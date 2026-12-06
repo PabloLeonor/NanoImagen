@@ -1,0 +1,13 @@
+# compilado
+out/
+out-test/
+dist/
+*.class
+# editores y sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# pruebas
+/tmp/
