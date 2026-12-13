@@ -1,0 +1,345 @@
+Pincel	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Goma de borrar	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Cubo de pintura	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Spray	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Cuentagotas	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Línea	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Cuadrado	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Círculo / óvalo	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Triángulo	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Selección cuadrada	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Selección libre	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Varita mágica	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Mover selección	nombre de herramienta de un editor de pixel art (se muestra como ayuda del botón)
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	
+Herramienta de plugin	
+Tiene que quedar al menos una capa	
+No hay capa debajo	
+No hay nada seleccionado	
+El portapapeles está vacío	
+La capa está oculta	
+No hay nada que transformar	
+No hay píxeles de ese color	
+Nada que deshacer	
+Nada que rehacer	
+La capa está oculta: actívala para dibujar	
+Tiene que quedar al menos un fotograma	
+Añade más fotogramas para animar	
+Lienzo: {0} x {1} px	lienzo = canvas
+Copiado ({0} píxeles)	
+Reemplazados {0} píxeles	
+Rampa de {0} colores desde el hueco {1}	rampa = gradient/ramp of colors; hueco = palette slot
+Dibujo indexado: desindexa para crear una rampa	
+La paleta está fijada: desfíjala para crear una rampa	
+Dibujo indexado: desindexa para cargar otra paleta	
+La paleta está fijada: desfíjala para cargar otra	
+Paleta fijada: el color solo se usa como principal	
+Normal	modo de mezcla de capas (Normal, Multiply, Screen, Lighten, Darken)
+Multiplicar	modo de mezcla de capas (Normal, Multiply, Screen, Lighten, Darken)
+Pantalla	modo de mezcla de capas (Normal, Multiply, Screen, Lighten, Darken)
+Aclarar	modo de mezcla de capas (Normal, Multiply, Screen, Lighten, Darken)
+Oscurecer	modo de mezcla de capas (Normal, Multiply, Screen, Lighten, Darken)
+sin guardar	unsaved (estado del archivo en la barra de estado)
+pos {0}	posición del cursor; breve
+{0} x {1} px ({2} x {3} bloques)	
+zoom {0}x	
+capa: {0}	
+Paleta	
+Indexada {0}	palette is indexed, N colors; breve
+Desindexar (vuelve a colores libres)	
+Indexar: reducir el dibujo a N colores	
+Paleta fijada (clic para desbloquear)	
+Fijar paleta (impide cambiarla)	
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	
+Página anterior de la paleta	
+Página siguiente de la paleta	
+Editar color (con transparencia)	
+Intercambiar color 1 y 2	
+Guardar paleta	
+Cargar paleta	
+Capas (fotograma {0})	
+Capa {0}	nombre por defecto de una capa
+ copia	sufijo que se añade al nombre al duplicar una capa, con espacio inicial: 'Capa 1 copia'
+Mostrar / ocultar capa	
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	
+Nueva capa	
+Duplicar capa	
+Borrar capa	
+Subir capa	
+Bajar capa	
+Unir con la capa de abajo	
+Propiedades de la capa: nombre, opacidad, mezcla	
+Imagen de referencia para calcar	calcar = trace over
+Nuevo dibujo (Ctrl+N)	
+Abrir (Ctrl+O)	
+Guardar (Ctrl+S)	
+Guardar como… (Ctrl+Mayús+S)	Mayús = Shift; traduce el nombre de la tecla como aparece en teclados de ese idioma
+Exportar imagen, hoja de sprites o código (Ctrl+E)	
+Importar hoja de sprites (corta una imagen en fotogramas)	
+Deshacer (Ctrl+Z)	
+Rehacer (Ctrl+Y)	
+Alejar (-)	
+Acercar (+)	
+Ajustar el dibujo a la ventana	
+Rejilla de píxeles	
+Rejilla de bloques de 16x16	
+apagado	off
+1 fotograma antes y después	
+2 fotogramas antes y después	
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	onion skin = ghost frames in animation
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	mosaico = tiling / seamless texture mode
+Tema de colores (claro, oscuro o personalizado)	
+Plugins (Lua): ver los cargados y recargarlos	
+Idioma	tooltip del botón de idioma; pon también el nombre en inglés tras una barra: 'Idioma / Language'
+Grosor: {0}	grosor = brush thickness/size
+Menos grosor ([)	
+Más grosor (])	
+Formas	
+Solo contorno	
+Solo relleno	
+Contorno y relleno	
+Tolerancia varita: {0}	varita = magic wand selection tool
+Menos tolerancia	
+Más tolerancia	
+Simetría y tramado	tramado = dithering
+Simetría horizontal (espejo izquierda-derecha)	
+Simetría vertical (espejo arriba-abajo)	
+Tramado: {0} (clic para cambiar)	
+50 %	
+25 %	
+75 %	
+Transformar (selección o capa)	
+Voltear horizontalmente	
+Voltear verticalmente	
+Girar 90° a la derecha	
+Girar 90° a la izquierda	
+Escalar x2	
+Escalar a la mitad	
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	
+Crear una rampa de color 1 a color 2 en la paleta	
+Vista previa: {0}	
+Vista previa	
+ (herramienta de plugin)	
+ (plugin)	
+Fondo	nombre de un color del tema de la interfaz. 
+Paneles	nombre de un color del tema de la interfaz. 
+Botones	nombre de un color del tema de la interfaz. 
+Botón con el ratón encima	nombre de un color del tema de la interfaz. hover
+Botón activo	nombre de un color del tema de la interfaz. 
+Texto del botón activo	nombre de un color del tema de la interfaz. 
+Bordes	nombre de un color del tema de la interfaz. 
+Texto	nombre de un color del tema de la interfaz. 
+Texto atenuado	nombre de un color del tema de la interfaz. dimmed text
+Fondo del lienzo	nombre de un color del tema de la interfaz. 
+Rejilla de bloques	nombre de un color del tema de la interfaz. 
+Avisos	nombre de un color del tema de la interfaz. toast notifications
+Cajas de texto	nombre de un color del tema de la interfaz. 
+Barra de estado	nombre de un color del tema de la interfaz. status bar
+Fotogramas ({0})  -  cada uno con sus capas	
+Nuevo fotograma	
+Duplicar fotograma	
+Borrar fotograma	
+Mover fotograma a la izquierda	
+Mover fotograma a la derecha	
+Parar animación (Espacio)	
+Animar (Espacio)	
+Menos retardo del fotograma	
+Más retardo del fotograma	
+Nueva etiqueta de animación (rango de fotogramas)	
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	
+Plugins (Lua)	
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	
+↻ Recargar	
+Volver a leer las carpetas de plugins	
+✓ Cerrar	
+{0} bloques	p.ej. '2 x 2 bloques'; el número ya incluye la x: se usa como '2 x 2 bloques'
+Nueva etiqueta de animación	
+Etiqueta de animación	
+Nombre (por ejemplo: andar, saltar)	
+Desde el fotograma	
+Hasta el fotograma	
+etiqueta	nombre por defecto de una etiqueta de animación (minúscula)
+🗑 Borrar	
+✓ Aceptar	
+✗ Cancelar	
+PNG indexado (paleta)	
+GIF animado	
+Hoja de sprites + JSON	sprite sheet
+Exportar	
+Imagen	
+Código	code
+Indexado (paleta + índices)	
+Indexado: solo para código	
+Dibujo indexado: se guarda	
+con su paleta ({0} colores).	
+Colores tal cual (máx. 256)	
+Reducir a	
+Reducir a {0} colores	
+Columnas	
+Separación	padding between sprites
+Hay {0} fotogramas:	
+PNG/JPG: un archivo por	
+fotograma, "nombre (fotograma x)".	
+GIF: una sola animación.	
+✓ Exportar	
+Texto (string)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+C (struct)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+C++ (objeto)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+Python (objeto)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+Java (objeto)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+Kotlin (objeto)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+JavaScript (objeto)	formato de exportación de código; conserva el nombre del lenguaje, traduce solo la palabra entre paréntesis
+Imagen de referencia	
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	
+📂 Cargar imagen...	
+Elegir la imagen	
+🗑 Quitar	
+Quitar la referencia	
+Mostrar	
+Opacidad: {0} %	
+{0} x {1} px (se ajusta al lienzo)	
+Todavía no hay ninguna imagen cargada.	
+Elegir color	
+Antes	before (color anterior)
+Ahora	now (color nuevo)
+Hex	
+Tema de la interfaz	
+Plantilla	preset/template
+◐ Oscuro	
+◐ Claro	
+(personalizado)	
+Pulsa un cuadro para cambiar ese color:	
+Propiedades de la capa	
+Nombre	
+Modo de mezcla	
+Importar hoja de sprites	
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	
+Ancho de celda	
+Alto de celda	
+Saltar las celdas totalmente vacías	
+Saldrán {0} x {1} celdas (cada una un fotograma).	
+Ese tamaño de celda no cabe en la imagen.	
+✓ Importar	
+{0} fotogramas importados	
+Nano imagen - nuevo dibujo	
+Nuevo dibujo	
+Cada bloque mide 16 x 16 píxeles.	
+Plantillas	
+{0} x {1} bloques	
+Ancho (bloques)	
+Alto (bloques)	
+Color de fondo del lienzo	
+Transparente (alfa)	
+Color:	
+(clic en el cuadro para elegirlo)	
+✓ Crear	
+Rampa de color	
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	
+Pasos	steps
+Mezcla RGB	
+Por tono	by hue
+Solo caben {0} colores desde ese hueco.	
+✓ Aplicar	
+Idioma / Language	título del diálogo de idioma
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	
+Hay cambios sin guardar. ¿Guardarlos?	
+Desindexar	botón de un aviso: quitar los colores indexados
+Editar con su paleta	
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	mantén los saltos de línea \n
+¿A cuántos colores quieres indexar el dibujo?	
+Indexar	
+"{0}" ya existe. ¿Sobrescribir?	
+Desindexado: ya puedes usar cualquier color	
+Indexado a {0} colores	
+Paleta guardada: {0}	
+No se pudo guardar la paleta	
+Paleta cargada: {0}	
+No se pudo cargar la paleta	
+Referencia: {0}	
+No se pudo abrir la imagen de referencia	
+No se pudo abrir el archivo	
+No se pudo cortar la hoja	
+No se pudo abrir la imagen	
+Esta imagen mide {0} x {1} píxeles.	
+Tiene más de {0} y menos de {1} píxeles de ancho.	
+Tiene más de {0} y menos de {1} píxeles de alto.	
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	
+Guardado: {0}	
+No se pudo guardar	
+No se pudo exportar	
+Exportado: {0}	
+Exportado: {0} y {1}	
+Exportadas {0} imágenes	
+Dibujo de Nano imagen (*.nano)	
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	
+Paleta de Nano imagen (*.npal)	
+La capa está oculta: actívala para usar "{0}"	
+el archivo es demasiado grande	
+el archivo no declara ningún plugin { ... }	
+plugin { ... } espera una tabla	
+a un plugin le falta name = "..."	
+{0}: place = "{1}" no existe (usa: {2})	
+{0}: type debe ser "tool" o "action"	
+{0}: una herramienta necesita press = function(x, y, btn) ... end	
+{0}: una acción necesita run = function() ... end	
+{0} tiene que ser una función	
+No es un archivo de Nano imagen	
+Archivo de una versión más nueva ({0})	
+Tamaño no válido	
+Paleta indexada no válida	
+La hoja saldría demasiado grande ({0} x {1})	
+No se pudo escribir PNG	
+No se pudo escribir PNG indexado	
+El tamaño de celda no cabe en la imagen	
+No es una paleta de Nano imagen	
+Color no válido en la paleta: {0}	
+Formato de imagen no reconocido	
+La imagen no está indexada	
+Hay más de 256 colores distintos: elige cuántos colores quieres	
+Hay más de 256 colores distintos: desmarca "Indexado"	
+Transformar	etiqueta corta (una palabra) sobre los botones de voltear/girar/escalar
+Pinta recorriendo los colores de la paleta	breve descripción de un plugin de ejemplo
+Contorno de 1 px con el color 1 alrededor del dibujo	breve descripción de un plugin de ejemplo
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	breve descripción de un plugin de ejemplo
+Invierte los colores de la capa o de la selección	breve descripción de un plugin de ejemplo
+Voltea horizontalmente la capa actual de todos los fotogramas	breve descripción de un plugin de ejemplo
+Sombra semitransparente abajo a la derecha	breve descripción de un plugin de ejemplo
+Acerca de	etiqueta del programa
+Editor de imágenes y sprites gratuito	etiqueta del programa
+Con la tecnología de:	etiqueta del programa
+Licencias completas en THIRD-PARTY-NOTICES.txt	etiqueta del programa
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	línea de tiempo
+Extender la celda al fotograma siguiente (lo crea si hace falta)	línea de tiempo
+Separar la celda: copia propia de la imagen	línea de tiempo
+Interpolar movimiento entre fotogramas	línea de tiempo
+Fotograma {0}: {1} ms	línea de tiempo
+Celda mantenida: es la misma imagen que la del fotograma anterior	línea de tiempo
+Clic: elegir esta celda	línea de tiempo
+No hay fotograma anterior	línea de tiempo
+Ya está enlazada con la anterior	línea de tiempo
+Celda enlazada: comparte imagen con la anterior	línea de tiempo
+Ya dura el fotograma siguiente	línea de tiempo
+La celda ya es independiente	línea de tiempo
+Celda separada: ahora tiene su propia imagen	línea de tiempo
+La celda de partida está vacía	línea de tiempo
+No cabe: el movimiento se sale del límite de tamaño	línea de tiempo
+Interpolados {0} fotogramas	línea de tiempo
+Interpolar movimiento	línea de tiempo
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	línea de tiempo
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	línea de tiempo
+Desde el fotograma (el actual)	línea de tiempo
+Mover en X (píxeles)	línea de tiempo
+Mover en Y (píxeles)	línea de tiempo
+Poner también la imagen movida en el fotograma final	línea de tiempo
+Pon cuánto se mueve (X o Y distinto de 0)	línea de tiempo
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	línea de tiempo
+Unir con la capa de abajo solo en los fotogramas elegidos	línea de tiempo
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	línea de tiempo
+Capas unidas en {0} fotograma(s)	línea de tiempo
+No hay otras capas visibles que juntar	línea de tiempo
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	línea de tiempo
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	selección
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	selección
+Desarrollado con la ayuda de Claude (Anthropic)	créditos del Acerca de

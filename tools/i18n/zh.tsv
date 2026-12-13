@@ -1,0 +1,345 @@
+Pincel	画笔
+Goma de borrar	橡皮擦
+Cubo de pintura	油漆桶
+Spray	喷枪
+Cuentagotas	取色器
+Línea	直线
+Cuadrado	矩形
+Círculo / óvalo	圆形 / 椭圆
+Triángulo	三角形
+Selección cuadrada	矩形选区
+Selección libre	自由选区
+Varita mágica	魔棒
+Mover selección	移动选区
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	放大镜 (单击: 放大, 右键: 缩小, 拖动: 缩放到区域)
+Herramienta de plugin	插件工具
+Tiene que quedar al menos una capa	至少要保留一个图层
+No hay capa debajo	下面没有图层
+No hay nada seleccionado	未选择任何内容
+El portapapeles está vacío	剪贴板为空
+La capa está oculta	图层已隐藏
+No hay nada que transformar	没有可变换的内容
+No hay píxeles de ese color	没有该颜色的像素
+Nada que deshacer	没有可撤销的操作
+Nada que rehacer	没有可重做的操作
+La capa está oculta: actívala para dibujar	图层已隐藏: 请显示后再绘制
+Tiene que quedar al menos un fotograma	至少要保留一帧
+Añade más fotogramas para animar	添加更多帧以制作动画
+Lienzo: {0} x {1} px	画布: {0} x {1} px
+Copiado ({0} píxeles)	已复制 ({0} 像素)
+Reemplazados {0} píxeles	已替换 {0} 个像素
+Rampa de {0} colores desde el hueco {1}	从槽位 {1} 起的 {0} 色渐变
+Dibujo indexado: desindexa para crear una rampa	已索引的图像: 取消索引后才能创建渐变
+La paleta está fijada: desfíjala para crear una rampa	调色板已锁定: 解锁后才能创建渐变
+Dibujo indexado: desindexa para cargar otra paleta	已索引的图像: 取消索引后才能载入其他调色板
+La paleta está fijada: desfíjala para cargar otra	调色板已锁定: 解锁后才能载入其他
+Paleta fijada: el color solo se usa como principal	调色板已锁定: 该颜色仅作为主色使用
+Normal	正常
+Multiplicar	正片叠底
+Pantalla	滤色
+Aclarar	变亮
+Oscurecer	变暗
+sin guardar	未保存
+pos {0}	位置 {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} 块)
+zoom {0}x	缩放 {0}x
+capa: {0}	图层: {0}
+Paleta	调色板
+Indexada {0}	已索引 {0}
+Desindexar (vuelve a colores libres)	取消索引 (恢复自由颜色)
+Indexar: reducir el dibujo a N colores	索引: 将图像减少为 N 种颜色
+Paleta fijada (clic para desbloquear)	调色板已锁定 (单击解锁)
+Fijar paleta (impide cambiarla)	锁定调色板 (禁止更改)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	槽位 {0}  |  单击: 颜色 1  |  右键: 颜色 2  |  双击: 编辑槽位
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	单击: 颜色 1  |  右键: 颜色 2  |  双击: 编辑
+Página anterior de la paleta	调色板上一页
+Página siguiente de la paleta	调色板下一页
+Editar color (con transparencia)	编辑颜色 (含透明度)
+Intercambiar color 1 y 2	交换颜色 1 和 2
+Guardar paleta	保存调色板
+Cargar paleta	载入调色板
+Capas (fotograma {0})	图层 (第 {0} 帧)
+Capa {0}	图层 {0}
+ copia	 副本
+Mostrar / ocultar capa	显示 / 隐藏图层
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	单击: 选择图层  |  双击: 属性 (名称, 不透明度, 混合)
+Nueva capa	新建图层
+Duplicar capa	复制图层
+Borrar capa	删除图层
+Subir capa	上移图层
+Bajar capa	下移图层
+Unir con la capa de abajo	向下合并
+Propiedades de la capa: nombre, opacidad, mezcla	图层属性: 名称, 不透明度, 混合
+Imagen de referencia para calcar	描摹参考图
+Nuevo dibujo (Ctrl+N)	新建图像 (Ctrl+N)
+Abrir (Ctrl+O)	打开 (Ctrl+O)
+Guardar (Ctrl+S)	保存 (Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	另存为… (Ctrl+Shift+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	导出图像, 精灵表或代码 (Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	导入精灵表 (将图像切成帧)
+Deshacer (Ctrl+Z)	撤销 (Ctrl+Z)
+Rehacer (Ctrl+Y)	重做 (Ctrl+Y)
+Alejar (-)	缩小 (-)
+Acercar (+)	放大 (+)
+Ajustar el dibujo a la ventana	适应窗口
+Rejilla de píxeles	像素网格
+Rejilla de bloques de 16x16	16x16 块网格
+apagado	关闭
+1 fotograma antes y después	前后各 1 帧
+2 fotogramas antes y después	前后各 2 帧
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	洋葱皮 (残影帧): {0} - 单击切换
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	平铺模式: 重复显示图像, 绘制越过边缘时从对侧出现
+Tema de colores (claro, oscuro o personalizado)	颜色主题 (浅色, 深色或自定义)
+Plugins (Lua): ver los cargados y recargarlos	插件 (Lua): 查看已载入的插件并重新载入
+Idioma	语言 / Language
+Grosor: {0}	粗细: {0}
+Menos grosor ([)	减小粗细 ([)
+Más grosor (])	增大粗细 (])
+Formas	形状
+Solo contorno	仅轮廓
+Solo relleno	仅填充
+Contorno y relleno	轮廓和填充
+Tolerancia varita: {0}	魔棒容差: {0}
+Menos tolerancia	减小容差
+Más tolerancia	增大容差
+Simetría y tramado	对称和抖动
+Simetría horizontal (espejo izquierda-derecha)	水平对称 (左右镜像)
+Simetría vertical (espejo arriba-abajo)	垂直对称 (上下镜像)
+Tramado: {0} (clic para cambiar)	抖动: {0} (单击切换)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	变换 (选区或图层)
+Voltear horizontalmente	水平翻转
+Voltear verticalmente	垂直翻转
+Girar 90° a la derecha	向右旋转 90°
+Girar 90° a la izquierda	向左旋转 90°
+Escalar x2	放大 2 倍
+Escalar a la mitad	缩小一半
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	将颜色 1 替换为颜色 2 (使用魔棒容差)
+Crear una rampa de color 1 a color 2 en la paleta	在调色板中创建从颜色 1 到颜色 2 的渐变
+Vista previa: {0}	预览: {0}
+Vista previa	预览
+ (herramienta de plugin)	 (插件工具)
+ (plugin)	 (插件)
+Fondo	背景
+Paneles	面板
+Botones	按钮
+Botón con el ratón encima	鼠标悬停的按钮
+Botón activo	激活的按钮
+Texto del botón activo	激活按钮的文字
+Bordes	边框
+Texto	文字
+Texto atenuado	暗淡文字
+Fondo del lienzo	画布背景
+Rejilla de bloques	块网格
+Avisos	提示
+Cajas de texto	文本框
+Barra de estado	状态栏
+Fotogramas ({0})  -  cada uno con sus capas	帧 ({0})  -  每帧有各自的图层
+Nuevo fotograma	新建帧
+Duplicar fotograma	复制帧
+Borrar fotograma	删除帧
+Mover fotograma a la izquierda	帧左移
+Mover fotograma a la derecha	帧右移
+Parar animación (Espacio)	停止动画 (空格)
+Animar (Espacio)	播放动画 (空格)
+Menos retardo del fotograma	减少帧延迟
+Más retardo del fotograma	增加帧延迟
+Nueva etiqueta de animación (rango de fotogramas)	新建动画标签 (帧范围)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	单击: 仅查看此动画并跳转  |  右键: 编辑或删除
+Plugins (Lua)	插件 (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	这些文件夹中的 .lua 文件 (启动时或点击"重新载入"时载入):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	还没有插件. 将 .lua 文件复制到上述文件夹, 然后点击"重新载入".
+↻ Recargar	↻ 重新载入
+Volver a leer las carpetas de plugins	重新读取插件文件夹
+✓ Cerrar	✓ 关闭
+{0} bloques	{0} 块
+Nueva etiqueta de animación	新建动画标签
+Etiqueta de animación	动画标签
+Nombre (por ejemplo: andar, saltar)	名称 (例如: 走路, 跳跃)
+Desde el fotograma	起始帧
+Hasta el fotograma	结束帧
+etiqueta	标签
+🗑 Borrar	🗑 删除
+✓ Aceptar	✓ 确定
+✗ Cancelar	✗ 取消
+PNG indexado (paleta)	索引 PNG (调色板)
+GIF animado	动画 GIF
+Hoja de sprites + JSON	精灵表 + JSON
+Exportar	导出
+Imagen	图像
+Código	代码
+Indexado (paleta + índices)	索引 (调色板 + 索引值)
+Indexado: solo para código	索引: 仅用于代码
+Dibujo indexado: se guarda	已索引图像: 将保存
+con su paleta ({0} colores).	其调色板 ({0} 色).
+Colores tal cual (máx. 256)	原样颜色 (最多 256)
+Reducir a	减少到
+Reducir a {0} colores	减少到 {0} 色
+Columnas	列数
+Separación	间距
+Hay {0} fotogramas:	共 {0} 帧:
+PNG/JPG: un archivo por	PNG/JPG: 每帧一个
+fotograma, "nombre (fotograma x)".	文件, "名称 (帧 x)".
+GIF: una sola animación.	GIF: 单个动画.
+✓ Exportar	✓ 导出
+Texto (string)	文本 (string)
+C (struct)	C (struct)
+C++ (objeto)	C++ (对象)
+Python (objeto)	Python (对象)
+Java (objeto)	Java (对象)
+Kotlin (objeto)	Kotlin (对象)
+JavaScript (objeto)	JavaScript (对象)
+Imagen de referencia	参考图
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	在图像下方显示半透明图像用于描摹. 不会保存到文件中.
+📂 Cargar imagen...	📂 载入图像...
+Elegir la imagen	选择图像
+🗑 Quitar	🗑 移除
+Quitar la referencia	移除参考图
+Mostrar	显示
+Opacidad: {0} %	不透明度: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (自动适应画布)
+Todavía no hay ninguna imagen cargada.	还没有载入任何图像.
+Elegir color	选择颜色
+Antes	之前
+Ahora	现在
+Hex	Hex
+Tema de la interfaz	界面主题
+Plantilla	预设
+◐ Oscuro	◐ 深色
+◐ Claro	◐ 浅色
+(personalizado)	(自定义)
+Pulsa un cuadro para cambiar ese color:	点击色块更改该颜色:
+Propiedades de la capa	图层属性
+Nombre	名称
+Modo de mezcla	混合模式
+Importar hoja de sprites	导入精灵表
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	图像大小为 {0} x {1} px. 将切成相同的单元格.
+Ancho de celda	单元格宽度
+Alto de celda	单元格高度
+Saltar las celdas totalmente vacías	跳过完全空白的单元格
+Saldrán {0} x {1} celdas (cada una un fotograma).	将得到 {0} x {1} 个单元格 (每个为一帧).
+Ese tamaño de celda no cabe en la imagen.	该单元格大小超出图像范围.
+✓ Importar	✓ 导入
+{0} fotogramas importados	已导入 {0} 帧
+Nano imagen - nuevo dibujo	Nano imagen - 新建图像
+Nuevo dibujo	新建图像
+Cada bloque mide 16 x 16 píxeles.	每个块为 16 x 16 像素.
+Plantillas	模板
+{0} x {1} bloques	{0} x {1} 块
+Ancho (bloques)	宽度 (块)
+Alto (bloques)	高度 (块)
+Color de fondo del lienzo	画布背景色
+Transparente (alfa)	透明 (alpha)
+Color:	颜色:
+(clic en el cuadro para elegirlo)	(点击色块选择)
+✓ Crear	✓ 创建
+Rampa de color	颜色渐变
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	从颜色 1 到颜色 2, 从调色板槽位 {0} 开始.
+Pasos	步数
+Mezcla RGB	RGB 混合
+Por tono	按色相
+Solo caben {0} colores desde ese hueco.	从该槽位起只能容纳 {0} 种颜色.
+✓ Aplicar	✓ 应用
+Idioma / Language	语言 / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	更改立即生效; 系统提示和文件选择器将在重启后更改.
+Hay cambios sin guardar. ¿Guardarlos?	有未保存的更改. 是否保存?
+Desindexar	取消索引
+Editar con su paleta	按其调色板编辑
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	该图像的颜色已索引 ({0} 色).\n要取消索引吗?\n\n取消索引: 可使用任意颜色.\n按其调色板编辑: 只能使用该调色板.
+¿A cuántos colores quieres indexar el dibujo?	要将图像索引为多少种颜色?
+Indexar	索引
+"{0}" ya existe. ¿Sobrescribir?	"{0}" 已存在. 是否覆盖?
+Desindexado: ya puedes usar cualquier color	已取消索引: 现在可使用任意颜色
+Indexado a {0} colores	已索引为 {0} 色
+Paleta guardada: {0}	调色板已保存: {0}
+No se pudo guardar la paleta	无法保存调色板
+Paleta cargada: {0}	调色板已载入: {0}
+No se pudo cargar la paleta	无法载入调色板
+Referencia: {0}	参考图: {0}
+No se pudo abrir la imagen de referencia	无法打开参考图
+No se pudo abrir el archivo	无法打开文件
+No se pudo cortar la hoja	无法切割精灵表
+No se pudo abrir la imagen	无法打开图像
+Esta imagen mide {0} x {1} píxeles.	该图像大小为 {0} x {1} 像素.
+Tiene más de {0} y menos de {1} píxeles de ancho.	宽度大于 {0} 且小于 {1} 像素.
+Tiene más de {0} y menos de {1} píxeles de alto.	高度大于 {0} 且小于 {1} 像素.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	不影响保存和文件, 但需要留意.
+Guardado: {0}	已保存: {0}
+No se pudo guardar	无法保存
+No se pudo exportar	无法导出
+Exportado: {0}	已导出: {0}
+Exportado: {0} y {1}	已导出: {0} 和 {1}
+Exportadas {0} imágenes	已导出 {0} 张图像
+Dibujo de Nano imagen (*.nano)	Nano imagen 图像 (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	图像和绘图 (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Nano imagen 调色板 (*.npal)
+La capa está oculta: actívala para usar "{0}"	图层已隐藏: 请显示后再使用"{0}"
+el archivo es demasiado grande	文件过大
+el archivo no declara ningún plugin { ... }	文件没有声明任何插件 { ... }
+plugin { ... } espera una tabla	plugin { ... } 需要一个表
+a un plugin le falta name = "..."	有插件缺少 name = "..."
+{0}: place = "{1}" no existe (usa: {2})	{0}: place = "{1}" 不存在 (可用: {2})
+{0}: type debe ser "tool" o "action"	{0}: type 必须是 "tool" 或 "action"
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: 工具需要 press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0}: 动作需要 run = function() ... end
+{0} tiene que ser una función	{0} 必须是函数
+No es un archivo de Nano imagen	不是 Nano imagen 文件
+Archivo de una versión más nueva ({0})	文件来自较新版本 ({0})
+Tamaño no válido	大小无效
+Paleta indexada no válida	索引调色板无效
+La hoja saldría demasiado grande ({0} x {1})	精灵表会过大 ({0} x {1})
+No se pudo escribir PNG	无法写入 PNG
+No se pudo escribir PNG indexado	无法写入索引 PNG
+El tamaño de celda no cabe en la imagen	单元格大小超出图像范围
+No es una paleta de Nano imagen	不是 Nano imagen 调色板
+Color no válido en la paleta: {0}	调色板中有无效颜色: {0}
+Formato de imagen no reconocido	无法识别的图像格式
+La imagen no está indexada	图像未索引
+Hay más de 256 colores distintos: elige cuántos colores quieres	有超过 256 种不同的颜色: 请选择要保留的颜色数
+Hay más de 256 colores distintos: desmarca "Indexado"	有超过 256 种不同的颜色: 请取消勾选"索引"
+Transformar	变换
+Pinta recorriendo los colores de la paleta	按调色板颜色依次绘制
+Contorno de 1 px con el color 1 alrededor del dibujo	用颜色1在图像周围描1像素轮廓
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4种绿色调(经典掌机调色板),放在调色板前几格
+Invierte los colores de la capa o de la selección	反转图层或选区的颜色
+Voltea horizontalmente la capa actual de todos los fotogramas	水平翻转所有帧的当前图层
+Sombra semitransparente abajo a la derecha	右下方的半透明阴影
+Acerca de	关于
+Editor de imágenes y sprites gratuito	免费的图像和精灵编辑器
+Con la tecnología de:	技术支持:
+Licencias completas en THIRD-PARTY-NOTICES.txt	完整许可证见 THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	将单元格与上一帧的链接(同一图像持续更久)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	将单元格延伸到下一帧(必要时创建)
+Separar la celda: copia propia de la imagen	分离单元格:拥有自己的图像副本
+Interpolar movimiento entre fotogramas	在帧之间插值运动
+Fotograma {0}: {1} ms	第 {0} 帧:{1} 毫秒
+Celda mantenida: es la misma imagen que la del fotograma anterior	保持的单元格:与上一帧是同一图像
+Clic: elegir esta celda	点击:选择此单元格
+No hay fotograma anterior	没有上一帧
+Ya está enlazada con la anterior	已与上一帧链接
+Celda enlazada: comparte imagen con la anterior	单元格已链接:与上一帧共享图像
+Ya dura el fotograma siguiente	已延伸到下一帧
+La celda ya es independiente	单元格已是独立的
+Celda separada: ahora tiene su propia imagen	单元格已分离:现在有自己的图像
+La celda de partida está vacía	起始单元格为空
+No cabe: el movimiento se sale del límite de tamaño	放不下:运动超出了尺寸限制
+Interpolados {0} fotogramas	已插值 {0} 帧
+Interpolar movimiento	插值运动
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	当前图层的图像逐步移动到结束帧。
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	如果该帧中图像已在别处,运动会自动算出。
+Desde el fotograma (el actual)	从帧(当前帧)
+Mover en X (píxeles)	X 方向移动(像素)
+Mover en Y (píxeles)	Y 方向移动(像素)
+Poner también la imagen movida en el fotograma final	同时将移动后的图像放入结束帧
+Pon cuánto se mueve (X o Y distinto de 0)	请设置移动距离(X 或 Y 不为 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Shift+点击:范围  |  Ctrl+点击:添加或移除
+Unir con la capa de abajo solo en los fotogramas elegidos	仅在所选帧中与下方图层合并
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	合并全部:仅在所选帧中把所有可见图层并入当前图层
+Capas unidas en {0} fotograma(s)	已在 {0} 帧中合并图层
+No hay otras capas visibles que juntar	没有其他可见图层可合并
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	注意:目标图层有不透明度或混合模式,外观可能不同
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	移动模式:拖动选区。点击选区:缩放和旋转
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	方块:缩放(Shift = 等比)· 右键:旋转 · 点击选区:退出
+Desarrollado con la ayuda de Claude (Anthropic)	在 Claude(Anthropic)的帮助下开发

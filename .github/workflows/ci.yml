@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        java: [11, 21]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - name: Pantalla virtual y fuentes
+        run: sudo apt-get update && sudo apt-get install -y xvfb fonts-dejavu-core
+      - name: Compilar y probar (con pantalla virtual)
+        run: xvfb-run -a -s "-screen 0 1400x900x24" ./test.sh
+      - name: Generar el .jar
+        run: ./tools/make-jar.sh
+      - uses: actions/upload-artifact@v4
+        if: matrix.java == 21
+        with:
+          name: NanoImagen
+          path: dist/

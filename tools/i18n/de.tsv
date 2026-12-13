@@ -1,0 +1,345 @@
+Pincel	Pinsel
+Goma de borrar	Radierer
+Cubo de pintura	Farbeimer
+Spray	Sprühdose
+Cuentagotas	Pipette
+Línea	Linie
+Cuadrado	Rechteck
+Círculo / óvalo	Kreis / Oval
+Triángulo	Dreieck
+Selección cuadrada	Rechteckauswahl
+Selección libre	Freie Auswahl
+Varita mágica	Zauberstab
+Mover selección	Auswahl verschieben
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	Lupe (Klick: rein, Rechtsklick: raus, Ziehen: Bereich)
+Herramienta de plugin	Plugin-Werkzeug
+Tiene que quedar al menos una capa	Mindestens eine Ebene muss bleiben
+No hay capa debajo	Keine Ebene darunter
+No hay nada seleccionado	Nichts ausgewählt
+El portapapeles está vacío	Zwischenablage ist leer
+La capa está oculta	Ebene ist ausgeblendet
+No hay nada que transformar	Nichts zu transformieren
+No hay píxeles de ese color	Keine Pixel dieser Farbe
+Nada que deshacer	Nichts rückgängig zu machen
+Nada que rehacer	Nichts wiederherzustellen
+La capa está oculta: actívala para dibujar	Ebene ausgeblendet: einblenden zum Zeichnen
+Tiene que quedar al menos un fotograma	Mindestens ein Frame muss bleiben
+Añade más fotogramas para animar	Mehr Frames zum Animieren hinzufügen
+Lienzo: {0} x {1} px	Leinwand: {0} x {1} px
+Copiado ({0} píxeles)	Kopiert ({0} Pixel)
+Reemplazados {0} píxeles	{0} Pixel ersetzt
+Rampa de {0} colores desde el hueco {1}	Verlauf aus {0} Farben ab Platz {1}
+Dibujo indexado: desindexa para crear una rampa	Indizierte Zeichnung: Indizierung aufheben für Verlauf
+La paleta está fijada: desfíjala para crear una rampa	Palette fixiert: Fixierung lösen für Verlauf
+Dibujo indexado: desindexa para cargar otra paleta	Indizierte Zeichnung: Indizierung aufheben, um andere Palette zu laden
+La paleta está fijada: desfíjala para cargar otra	Palette fixiert: Fixierung lösen, um andere zu laden
+Paleta fijada: el color solo se usa como principal	Palette fixiert: Farbe nur als Hauptfarbe
+Normal	Normal
+Multiplicar	Multiplizieren
+Pantalla	Bildschirm
+Aclarar	Aufhellen
+Oscurecer	Abdunkeln
+sin guardar	ungespeichert
+pos {0}	Pos {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} Blöcke)
+zoom {0}x	Zoom {0}x
+capa: {0}	Ebene: {0}
+Paleta	Palette
+Indexada {0}	Indiziert {0}
+Desindexar (vuelve a colores libres)	Indizierung aufheben (freie Farben)
+Indexar: reducir el dibujo a N colores	Indizieren: Zeichnung auf N Farben reduzieren
+Paleta fijada (clic para desbloquear)	Palette fixiert (Klick zum Lösen)
+Fijar paleta (impide cambiarla)	Palette fixieren (verhindert Änderung)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	Platz {0}  |  Klick: Farbe 1  |  Rechtsklick: Farbe 2  |  Doppelklick: Platz bearbeiten
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	Klick: Farbe 1  |  Rechtsklick: Farbe 2  |  Doppelklick: bearbeiten
+Página anterior de la paleta	Vorherige Palettenseite
+Página siguiente de la paleta	Nächste Palettenseite
+Editar color (con transparencia)	Farbe bearbeiten (mit Transparenz)
+Intercambiar color 1 y 2	Farbe 1 und 2 tauschen
+Guardar paleta	Palette speichern
+Cargar paleta	Palette laden
+Capas (fotograma {0})	Ebenen (Frame {0})
+Capa {0}	Ebene {0}
+ copia	 Kopie
+Mostrar / ocultar capa	Ebene ein-/ausblenden
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	Klick: Ebene wählen  |  Doppelklick: Eigenschaften (Name, Deckkraft, Mischung)
+Nueva capa	Neue Ebene
+Duplicar capa	Ebene duplizieren
+Borrar capa	Ebene löschen
+Subir capa	Ebene nach oben
+Bajar capa	Ebene nach unten
+Unir con la capa de abajo	Mit Ebene darunter vereinen
+Propiedades de la capa: nombre, opacidad, mezcla	Ebeneneigenschaften: Name, Deckkraft, Mischung
+Imagen de referencia para calcar	Referenzbild zum Nachzeichnen
+Nuevo dibujo (Ctrl+N)	Neue Zeichnung (Strg+N)
+Abrir (Ctrl+O)	Öffnen (Strg+O)
+Guardar (Ctrl+S)	Speichern (Strg+S)
+Guardar como… (Ctrl+Mayús+S)	Speichern unter… (Strg+Umschalt+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	Bild, Sprite-Sheet oder Code exportieren (Strg+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	Sprite-Sheet importieren (schneidet Bild in Frames)
+Deshacer (Ctrl+Z)	Rückgängig (Strg+Z)
+Rehacer (Ctrl+Y)	Wiederholen (Strg+Y)
+Alejar (-)	Verkleinern (-)
+Acercar (+)	Vergrößern (+)
+Ajustar el dibujo a la ventana	Zeichnung an Fenster anpassen
+Rejilla de píxeles	Pixelraster
+Rejilla de bloques de 16x16	16x16-Blockraster
+apagado	aus
+1 fotograma antes y después	1 Frame davor und danach
+2 fotogramas antes y después	2 Frames davor und danach
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	Onion Skin (Geister-Frames): {0} - Klick zum Ändern
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	Kachelmodus: Zeichnung wiederholt anzeigen, über den Gegenrand malen
+Tema de colores (claro, oscuro o personalizado)	Farbschema (hell, dunkel oder eigenes)
+Plugins (Lua): ver los cargados y recargarlos	Plugins (Lua): geladene anzeigen und neu laden
+Idioma	Sprache / Language
+Grosor: {0}	Stärke: {0}
+Menos grosor ([)	Dünner ([)
+Más grosor (])	Dicker (])
+Formas	Formen
+Solo contorno	Nur Kontur
+Solo relleno	Nur Füllung
+Contorno y relleno	Kontur und Füllung
+Tolerancia varita: {0}	Zauberstab-Toleranz: {0}
+Menos tolerancia	Weniger Toleranz
+Más tolerancia	Mehr Toleranz
+Simetría y tramado	Symmetrie und Dithering
+Simetría horizontal (espejo izquierda-derecha)	Horizontale Symmetrie (Spiegel links-rechts)
+Simetría vertical (espejo arriba-abajo)	Vertikale Symmetrie (Spiegel oben-unten)
+Tramado: {0} (clic para cambiar)	Dithering: {0} (Klick zum Ändern)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	Transformieren (Auswahl oder Ebene)
+Voltear horizontalmente	Horizontal spiegeln
+Voltear verticalmente	Vertikal spiegeln
+Girar 90° a la derecha	90° nach rechts drehen
+Girar 90° a la izquierda	90° nach links drehen
+Escalar x2	Auf x2 skalieren
+Escalar a la mitad	Auf die Hälfte skalieren
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	Farbe 1 durch Farbe 2 ersetzen (mit Zauberstab-Toleranz)
+Crear una rampa de color 1 a color 2 en la paleta	Verlauf von Farbe 1 zu Farbe 2 in Palette erstellen
+Vista previa: {0}	Vorschau: {0}
+Vista previa	Vorschau
+ (herramienta de plugin)	 (Plugin-Werkzeug)
+ (plugin)	 (Plugin)
+Fondo	Hintergrund
+Paneles	Panels
+Botones	Schaltflächen
+Botón con el ratón encima	Schaltfläche unter Maus
+Botón activo	Aktive Schaltfläche
+Texto del botón activo	Text aktiver Schaltfläche
+Bordes	Rahmen
+Texto	Text
+Texto atenuado	Blasser Text
+Fondo del lienzo	Leinwandhintergrund
+Rejilla de bloques	Blockraster
+Avisos	Hinweise
+Cajas de texto	Textfelder
+Barra de estado	Statusleiste
+Fotogramas ({0})  -  cada uno con sus capas	Frames ({0})  -  je mit eigenen Ebenen
+Nuevo fotograma	Neuer Frame
+Duplicar fotograma	Frame duplizieren
+Borrar fotograma	Frame löschen
+Mover fotograma a la izquierda	Frame nach links
+Mover fotograma a la derecha	Frame nach rechts
+Parar animación (Espacio)	Animation stoppen (Leertaste)
+Animar (Espacio)	Animieren (Leertaste)
+Menos retardo del fotograma	Weniger Frame-Verzögerung
+Más retardo del fotograma	Mehr Frame-Verzögerung
+Nueva etiqueta de animación (rango de fotogramas)	Neuer Animations-Tag (Frame-Bereich)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	Klick: nur diese Animation zeigen und hingehen  |  Rechtsklick: bearbeiten oder löschen
+Plugins (Lua)	Plugins (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	.lua-Dateien in diesen Ordnern (beim Start oder mit Neu laden geladen):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	Noch keine Plugins. .lua-Datei in einen dieser Ordner kopieren und Neu laden klicken.
+↻ Recargar	↻ Neu laden
+Volver a leer las carpetas de plugins	Plugin-Ordner neu einlesen
+✓ Cerrar	✓ Schließen
+{0} bloques	{0} Blöcke
+Nueva etiqueta de animación	Neuer Animations-Tag
+Etiqueta de animación	Animations-Tag
+Nombre (por ejemplo: andar, saltar)	Name (z. B. gehen, springen)
+Desde el fotograma	Ab Frame
+Hasta el fotograma	Bis Frame
+etiqueta	tag
+🗑 Borrar	🗑 Löschen
+✓ Aceptar	✓ OK
+✗ Cancelar	✗ Abbrechen
+PNG indexado (paleta)	Indiziertes PNG (Palette)
+GIF animado	Animiertes GIF
+Hoja de sprites + JSON	Sprite-Sheet + JSON
+Exportar	Exportieren
+Imagen	Bild
+Código	Code
+Indexado (paleta + índices)	Indiziert (Palette + Indizes)
+Indexado: solo para código	Indiziert: nur für Code
+Dibujo indexado: se guarda	Indizierte Zeichnung: wird
+con su paleta ({0} colores).	mit Palette ({0} Farben) gespeichert.
+Colores tal cual (máx. 256)	Farben unverändert (max. 256)
+Reducir a	Reduzieren auf
+Reducir a {0} colores	Auf {0} Farben reduzieren
+Columnas	Spalten
+Separación	Abstand
+Hay {0} fotogramas:	Es gibt {0} Frames:
+PNG/JPG: un archivo por	PNG/JPG: eine Datei pro
+fotograma, "nombre (fotograma x)".	Frame, "Name (Frame x)".
+GIF: una sola animación.	GIF: nur eine Animation.
+✓ Exportar	✓ Exportieren
+Texto (string)	Text (String)
+C (struct)	C (struct)
+C++ (objeto)	C++ (Objekt)
+Python (objeto)	Python (Objekt)
+Java (objeto)	Java (Objekt)
+Kotlin (objeto)	Kotlin (Objekt)
+JavaScript (objeto)	JavaScript (Objekt)
+Imagen de referencia	Referenzbild
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	Halbtransparentes Bild unter der Zeichnung zum Nachzeichnen. Wird nicht in der Datei gespeichert.
+📂 Cargar imagen...	📂 Bild laden...
+Elegir la imagen	Bild wählen
+🗑 Quitar	🗑 Entfernen
+Quitar la referencia	Referenz entfernen
+Mostrar	Anzeigen
+Opacidad: {0} %	Deckkraft: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (an Leinwand angepasst)
+Todavía no hay ninguna imagen cargada.	Noch kein Bild geladen.
+Elegir color	Farbe wählen
+Antes	Vorher
+Ahora	Jetzt
+Hex	Hex
+Tema de la interfaz	Oberflächenthema
+Plantilla	Vorlage
+◐ Oscuro	◐ Dunkel
+◐ Claro	◐ Hell
+(personalizado)	(eigenes)
+Pulsa un cuadro para cambiar ese color:	Feld anklicken, um die Farbe zu ändern:
+Propiedades de la capa	Ebeneneigenschaften
+Nombre	Name
+Modo de mezcla	Mischmodus
+Importar hoja de sprites	Sprite-Sheet importieren
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	Das Bild misst {0} x {1} px. Es wird in gleiche Zellen geschnitten.
+Ancho de celda	Zellbreite
+Alto de celda	Zellhöhe
+Saltar las celdas totalmente vacías	Ganz leere Zellen überspringen
+Saldrán {0} x {1} celdas (cada una un fotograma).	Ergibt {0} x {1} Zellen (je ein Frame).
+Ese tamaño de celda no cabe en la imagen.	Diese Zellgröße passt nicht ins Bild.
+✓ Importar	✓ Importieren
+{0} fotogramas importados	{0} Frames importiert
+Nano imagen - nuevo dibujo	Nano imagen - Neue Zeichnung
+Nuevo dibujo	Neue Zeichnung
+Cada bloque mide 16 x 16 píxeles.	Jeder Block misst 16 x 16 Pixel.
+Plantillas	Vorlagen
+{0} x {1} bloques	{0} x {1} Blöcke
+Ancho (bloques)	Breite (Blöcke)
+Alto (bloques)	Höhe (Blöcke)
+Color de fondo del lienzo	Hintergrundfarbe der Leinwand
+Transparente (alfa)	Transparent (Alpha)
+Color:	Farbe:
+(clic en el cuadro para elegirlo)	(Feld anklicken zum Wählen)
+✓ Crear	✓ Erstellen
+Rampa de color	Farbverlauf
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	Von Farbe 1 zu Farbe 2, beginnend bei Palettenplatz {0}.
+Pasos	Schritte
+Mezcla RGB	RGB-Mischung
+Por tono	Nach Farbton
+Solo caben {0} colores desde ese hueco.	Ab diesem Platz passen nur {0} Farben.
+✓ Aplicar	✓ Anwenden
+Idioma / Language	Sprache / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	Änderung gilt sofort; Systemmeldungen und Dateiauswahl ändern sich nach Neustart.
+Hay cambios sin guardar. ¿Guardarlos?	Es gibt ungespeicherte Änderungen. Speichern?
+Desindexar	Indizierung aufheben
+Editar con su paleta	Mit Palette bearbeiten
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	Dieses Bild hat indizierte Farben ({0} Farben).\nIndizierung aufheben?\n\nAufheben: beliebige Farben nutzbar.\nMit Palette bearbeiten: nur diese Palette nutzbar.
+¿A cuántos colores quieres indexar el dibujo?	Auf wie viele Farben indizieren?
+Indexar	Indizieren
+"{0}" ya existe. ¿Sobrescribir?	"{0}" existiert bereits. Überschreiben?
+Desindexado: ya puedes usar cualquier color	Indizierung aufgehoben: beliebige Farben nutzbar
+Indexado a {0} colores	Auf {0} Farben indiziert
+Paleta guardada: {0}	Palette gespeichert: {0}
+No se pudo guardar la paleta	Palette konnte nicht gespeichert werden
+Paleta cargada: {0}	Palette geladen: {0}
+No se pudo cargar la paleta	Palette konnte nicht geladen werden
+Referencia: {0}	Referenz: {0}
+No se pudo abrir la imagen de referencia	Referenzbild konnte nicht geöffnet werden
+No se pudo abrir el archivo	Datei konnte nicht geöffnet werden
+No se pudo cortar la hoja	Sheet konnte nicht geschnitten werden
+No se pudo abrir la imagen	Bild konnte nicht geöffnet werden
+Esta imagen mide {0} x {1} píxeles.	Dieses Bild misst {0} x {1} Pixel.
+Tiene más de {0} y menos de {1} píxeles de ancho.	Breite über {0} und unter {1} Pixel.
+Tiene más de {0} y menos de {1} píxeles de alto.	Höhe über {0} und unter {1} Pixel.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	Beeinflusst weder Speichern noch Datei, sollte aber beachtet werden.
+Guardado: {0}	Gespeichert: {0}
+No se pudo guardar	Speichern fehlgeschlagen
+No se pudo exportar	Export fehlgeschlagen
+Exportado: {0}	Exportiert: {0}
+Exportado: {0} y {1}	Exportiert: {0} und {1}
+Exportadas {0} imágenes	{0} Bilder exportiert
+Dibujo de Nano imagen (*.nano)	Nano imagen-Zeichnung (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	Bilder und Zeichnungen (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Nano imagen-Palette (*.npal)
+La capa está oculta: actívala para usar "{0}"	Ebene ausgeblendet: einblenden, um "{0}" zu nutzen
+el archivo es demasiado grande	Datei ist zu groß
+el archivo no declara ningún plugin { ... }	Datei deklariert kein plugin { ... }
+plugin { ... } espera una tabla	plugin { ... } erwartet eine Tabelle
+a un plugin le falta name = "..."	einem Plugin fehlt name = "..."
+{0}: place = "{1}" no existe (usa: {2})	{0}: place = "{1}" existiert nicht (nutze: {2})
+{0}: type debe ser "tool" o "action"	{0}: type muss "tool" oder "action" sein
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: ein Werkzeug braucht press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0}: eine Aktion braucht run = function() ... end
+{0} tiene que ser una función	{0} muss eine Funktion sein
+No es un archivo de Nano imagen	Keine Nano imagen-Datei
+Archivo de una versión más nueva ({0})	Datei aus neuerer Version ({0})
+Tamaño no válido	Ungültige Größe
+Paleta indexada no válida	Ungültige indizierte Palette
+La hoja saldría demasiado grande ({0} x {1})	Sheet würde zu groß ({0} x {1})
+No se pudo escribir PNG	PNG konnte nicht geschrieben werden
+No se pudo escribir PNG indexado	Indiziertes PNG konnte nicht geschrieben werden
+El tamaño de celda no cabe en la imagen	Zellgröße passt nicht ins Bild
+No es una paleta de Nano imagen	Keine Nano imagen-Palette
+Color no válido en la paleta: {0}	Ungültige Farbe in der Palette: {0}
+Formato de imagen no reconocido	Bildformat nicht erkannt
+La imagen no está indexada	Bild ist nicht indiziert
+Hay más de 256 colores distintos: elige cuántos colores quieres	Über 256 verschiedene Farben: Farbanzahl wählen
+Hay más de 256 colores distintos: desmarca "Indexado"	Über 256 verschiedene Farben: "Indiziert" abwählen
+Transformar	Transformieren
+Pinta recorriendo los colores de la paleta	Malt mit den Palettenfarben der Reihe nach
+Contorno de 1 px con el color 1 alrededor del dibujo	1-px-Kontur in Farbe 1 um die Zeichnung
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4 Grüntöne (klassische Handheld-Paletten) in den ersten Palettenplätzen
+Invierte los colores de la capa o de la selección	Invertiert die Farben von Ebene oder Auswahl
+Voltea horizontalmente la capa actual de todos los fotogramas	Spiegelt die aktuelle Ebene aller Frames horizontal
+Sombra semitransparente abajo a la derecha	Halbtransparenter Schatten unten rechts
+Acerca de	Info
+Editor de imágenes y sprites gratuito	Kostenloser Bild- und Sprite-Editor
+Con la tecnología de:	Basiert auf:
+Licencias completas en THIRD-PARTY-NOTICES.txt	Vollständige Lizenzen in THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	Zelle mit der des vorigen Bildes verknüpfen (dasselbe Bild dauert länger)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	Zelle auf das nächste Bild ausdehnen (wird bei Bedarf erstellt)
+Separar la celda: copia propia de la imagen	Zelle trennen: eigene Kopie des Bildes
+Interpolar movimiento entre fotogramas	Bewegung zwischen Bildern interpolieren
+Fotograma {0}: {1} ms	Bild {0}: {1} ms
+Celda mantenida: es la misma imagen que la del fotograma anterior	Gehaltene Zelle: dasselbe Bild wie im vorigen Bild
+Clic: elegir esta celda	Klick: diese Zelle wählen
+No hay fotograma anterior	Es gibt kein vorheriges Bild
+Ya está enlazada con la anterior	Bereits mit der vorigen verknüpft
+Celda enlazada: comparte imagen con la anterior	Zelle verknüpft: teilt das Bild mit der vorigen
+Ya dura el fotograma siguiente	Sie dauert bereits bis zum nächsten Bild
+La celda ya es independiente	Die Zelle ist bereits unabhängig
+Celda separada: ahora tiene su propia imagen	Zelle getrennt: sie hat jetzt ihr eigenes Bild
+La celda de partida está vacía	Die Startzelle ist leer
+No cabe: el movimiento se sale del límite de tamaño	Passt nicht: die Bewegung überschreitet die Größengrenze
+Interpolados {0} fotogramas	{0} Bilder interpoliert
+Interpolar movimiento	Bewegung interpolieren
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	Das Bild der aktuellen Ebene bewegt sich nach und nach bis zum Endbild.
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	Hat dieses Bild es schon an anderer Stelle, ergibt sich die Bewegung von selbst.
+Desde el fotograma (el actual)	Ab Bild (das aktuelle)
+Mover en X (píxeles)	Verschieben in X (Pixel)
+Mover en Y (píxeles)	Verschieben in Y (Pixel)
+Poner también la imagen movida en el fotograma final	Das verschobene Bild auch ins Endbild setzen
+Pon cuánto se mueve (X o Y distinto de 0)	Gib an, wie weit es sich bewegt (X oder Y ungleich 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Umschalt+Klick: Bereich  |  Strg+Klick: hinzufügen oder entfernen
+Unir con la capa de abajo solo en los fotogramas elegidos	Nur in den gewählten Bildern mit der Ebene darunter vereinen
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	Reduzieren: alle sichtbaren Ebenen in die aktuelle Ebene, nur in den gewählten Bildern
+Capas unidas en {0} fotograma(s)	Ebenen in {0} Bild(ern) vereint
+No hay otras capas visibles que juntar	Es gibt keine weiteren sichtbaren Ebenen zum Vereinen
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	Achtung: Die Zielebene hat Deckkraft oder Mischmodus und kann anders aussehen
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	Verschiebemodus: Auswahl ziehen. Klick darauf: skalieren und drehen
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	Quadrate: skalieren (Umschalt = proportional) · Rechtsklick: drehen · Klick auf Auswahl: Ende
+Desarrollado con la ayuda de Claude (Anthropic)	Entwickelt mit Hilfe von Claude (Anthropic)

@@ -1,0 +1,345 @@
+Pincel	Brush
+Goma de borrar	Eraser
+Cubo de pintura	Paint bucket
+Spray	Spray
+Cuentagotas	Eyedropper
+Línea	Line
+Cuadrado	Rectangle
+Círculo / óvalo	Circle / ellipse
+Triángulo	Triangle
+Selección cuadrada	Rectangle select
+Selección libre	Free select
+Varita mágica	Magic wand
+Mover selección	Move selection
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	Zoom (click: zoom in, right-click: zoom out, drag: zoom to area)
+Herramienta de plugin	Plugin tool
+Tiene que quedar al menos una capa	At least one layer must remain
+No hay capa debajo	No layer below
+No hay nada seleccionado	Nothing selected
+El portapapeles está vacío	Clipboard is empty
+La capa está oculta	Layer is hidden
+No hay nada que transformar	Nothing to transform
+No hay píxeles de ese color	No pixels of that color
+Nada que deshacer	Nothing to undo
+Nada que rehacer	Nothing to redo
+La capa está oculta: actívala para dibujar	Layer is hidden: show it to draw
+Tiene que quedar al menos un fotograma	At least one frame must remain
+Añade más fotogramas para animar	Add more frames to animate
+Lienzo: {0} x {1} px	Canvas: {0} x {1} px
+Copiado ({0} píxeles)	Copied ({0} pixels)
+Reemplazados {0} píxeles	Replaced {0} pixels
+Rampa de {0} colores desde el hueco {1}	{0}-color ramp from slot {1}
+Dibujo indexado: desindexa para crear una rampa	Indexed image: unindex to create a ramp
+La paleta está fijada: desfíjala para crear una rampa	Palette is locked: unlock it to create a ramp
+Dibujo indexado: desindexa para cargar otra paleta	Indexed image: unindex to load another palette
+La paleta está fijada: desfíjala para cargar otra	Palette is locked: unlock it to load another
+Paleta fijada: el color solo se usa como principal	Palette locked: color is only used as primary
+Normal	Normal
+Multiplicar	Multiply
+Pantalla	Screen
+Aclarar	Lighten
+Oscurecer	Darken
+sin guardar	unsaved
+pos {0}	pos {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} blocks)
+zoom {0}x	zoom {0}x
+capa: {0}	layer: {0}
+Paleta	Palette
+Indexada {0}	Indexed {0}
+Desindexar (vuelve a colores libres)	Unindex (back to free colors)
+Indexar: reducir el dibujo a N colores	Index: reduce image to N colors
+Paleta fijada (clic para desbloquear)	Palette locked (click to unlock)
+Fijar paleta (impide cambiarla)	Lock palette (prevents changes)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	Slot {0}  |  click: color 1  |  right-click: color 2  |  double-click: edit slot
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	Click: color 1  |  right-click: color 2  |  double-click: edit
+Página anterior de la paleta	Previous palette page
+Página siguiente de la paleta	Next palette page
+Editar color (con transparencia)	Edit color (with transparency)
+Intercambiar color 1 y 2	Swap color 1 and 2
+Guardar paleta	Save palette
+Cargar paleta	Load palette
+Capas (fotograma {0})	Layers (frame {0})
+Capa {0}	Layer {0}
+ copia	 copy
+Mostrar / ocultar capa	Show / hide layer
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	Click: select layer  |  double-click: properties (name, opacity, blend)
+Nueva capa	New layer
+Duplicar capa	Duplicate layer
+Borrar capa	Delete layer
+Subir capa	Move layer up
+Bajar capa	Move layer down
+Unir con la capa de abajo	Merge down
+Propiedades de la capa: nombre, opacidad, mezcla	Layer properties: name, opacity, blend
+Imagen de referencia para calcar	Reference image for tracing
+Nuevo dibujo (Ctrl+N)	New image (Ctrl+N)
+Abrir (Ctrl+O)	Open (Ctrl+O)
+Guardar (Ctrl+S)	Save (Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	Save as… (Ctrl+Shift+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	Export image, sprite sheet or code (Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	Import sprite sheet (slices an image into frames)
+Deshacer (Ctrl+Z)	Undo (Ctrl+Z)
+Rehacer (Ctrl+Y)	Redo (Ctrl+Y)
+Alejar (-)	Zoom out (-)
+Acercar (+)	Zoom in (+)
+Ajustar el dibujo a la ventana	Fit image to window
+Rejilla de píxeles	Pixel grid
+Rejilla de bloques de 16x16	16x16 block grid
+apagado	off
+1 fotograma antes y después	1 frame before and after
+2 fotogramas antes y después	2 frames before and after
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	Onion skin (ghost frames): {0} - click to change
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	Tile mode: see the image repeated and paint wrapping around the opposite edge
+Tema de colores (claro, oscuro o personalizado)	Color theme (light, dark or custom)
+Plugins (Lua): ver los cargados y recargarlos	Plugins (Lua): view loaded ones and reload them
+Idioma	Language / Idioma
+Grosor: {0}	Size: {0}
+Menos grosor ([)	Smaller size ([)
+Más grosor (])	Larger size (])
+Formas	Shapes
+Solo contorno	Outline only
+Solo relleno	Fill only
+Contorno y relleno	Outline and fill
+Tolerancia varita: {0}	Wand tolerance: {0}
+Menos tolerancia	Lower tolerance
+Más tolerancia	Higher tolerance
+Simetría y tramado	Symmetry and dithering
+Simetría horizontal (espejo izquierda-derecha)	Horizontal symmetry (left-right mirror)
+Simetría vertical (espejo arriba-abajo)	Vertical symmetry (top-bottom mirror)
+Tramado: {0} (clic para cambiar)	Dithering: {0} (click to change)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	Transform (selection or layer)
+Voltear horizontalmente	Flip horizontally
+Voltear verticalmente	Flip vertically
+Girar 90° a la derecha	Rotate 90° clockwise
+Girar 90° a la izquierda	Rotate 90° counterclockwise
+Escalar x2	Scale x2
+Escalar a la mitad	Scale to half
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	Replace color 1 with color 2 (using wand tolerance)
+Crear una rampa de color 1 a color 2 en la paleta	Create a ramp from color 1 to color 2 in the palette
+Vista previa: {0}	Preview: {0}
+Vista previa	Preview
+ (herramienta de plugin)	 (plugin tool)
+ (plugin)	 (plugin)
+Fondo	Background
+Paneles	Panels
+Botones	Buttons
+Botón con el ratón encima	Button hover
+Botón activo	Active button
+Texto del botón activo	Active button text
+Bordes	Borders
+Texto	Text
+Texto atenuado	Dimmed text
+Fondo del lienzo	Canvas background
+Rejilla de bloques	Block grid
+Avisos	Notices
+Cajas de texto	Text boxes
+Barra de estado	Status bar
+Fotogramas ({0})  -  cada uno con sus capas	Frames ({0})  -  each with its layers
+Nuevo fotograma	New frame
+Duplicar fotograma	Duplicate frame
+Borrar fotograma	Delete frame
+Mover fotograma a la izquierda	Move frame left
+Mover fotograma a la derecha	Move frame right
+Parar animación (Espacio)	Stop animation (Space)
+Animar (Espacio)	Play animation (Space)
+Menos retardo del fotograma	Shorter frame delay
+Más retardo del fotograma	Longer frame delay
+Nueva etiqueta de animación (rango de fotogramas)	New animation tag (frame range)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	Click: show only this animation and go to it  |  right-click: edit or delete
+Plugins (Lua)	Plugins (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	.lua files in these folders (loaded at startup or on Reload):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	No plugins yet. Copy a .lua file to one of those folders and click Reload.
+↻ Recargar	↻ Reload
+Volver a leer las carpetas de plugins	Re-read the plugin folders
+✓ Cerrar	✓ Close
+{0} bloques	{0} blocks
+Nueva etiqueta de animación	New animation tag
+Etiqueta de animación	Animation tag
+Nombre (por ejemplo: andar, saltar)	Name (e.g. walk, jump)
+Desde el fotograma	From frame
+Hasta el fotograma	To frame
+etiqueta	tag
+🗑 Borrar	🗑 Delete
+✓ Aceptar	✓ OK
+✗ Cancelar	✗ Cancel
+PNG indexado (paleta)	Indexed PNG (palette)
+GIF animado	Animated GIF
+Hoja de sprites + JSON	Sprite sheet + JSON
+Exportar	Export
+Imagen	Image
+Código	Code
+Indexado (paleta + índices)	Indexed (palette + indices)
+Indexado: solo para código	Indexed: code only
+Dibujo indexado: se guarda	Indexed image: saved
+con su paleta ({0} colores).	with its palette ({0} colors).
+Colores tal cual (máx. 256)	Colors as is (max 256)
+Reducir a	Reduce to
+Reducir a {0} colores	Reduce to {0} colors
+Columnas	Columns
+Separación	Padding
+Hay {0} fotogramas:	There are {0} frames:
+PNG/JPG: un archivo por	PNG/JPG: one file per
+fotograma, "nombre (fotograma x)".	frame, "name (frame x)".
+GIF: una sola animación.	GIF: a single animation.
+✓ Exportar	✓ Export
+Texto (string)	Text (string)
+C (struct)	C (struct)
+C++ (objeto)	C++ (object)
+Python (objeto)	Python (object)
+Java (objeto)	Java (object)
+Kotlin (objeto)	Kotlin (object)
+JavaScript (objeto)	JavaScript (object)
+Imagen de referencia	Reference image
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	A semi-transparent image under the drawing for tracing. Not saved in the file.
+📂 Cargar imagen...	📂 Load image...
+Elegir la imagen	Choose the image
+🗑 Quitar	🗑 Remove
+Quitar la referencia	Remove the reference
+Mostrar	Show
+Opacidad: {0} %	Opacity: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (fits the canvas)
+Todavía no hay ninguna imagen cargada.	No image loaded yet.
+Elegir color	Choose color
+Antes	Before
+Ahora	After
+Hex	Hex
+Tema de la interfaz	Interface theme
+Plantilla	Preset
+◐ Oscuro	◐ Dark
+◐ Claro	◐ Light
+(personalizado)	(custom)
+Pulsa un cuadro para cambiar ese color:	Click a box to change that color:
+Propiedades de la capa	Layer properties
+Nombre	Name
+Modo de mezcla	Blend mode
+Importar hoja de sprites	Import sprite sheet
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	The image is {0} x {1} px. It is sliced into equal cells.
+Ancho de celda	Cell width
+Alto de celda	Cell height
+Saltar las celdas totalmente vacías	Skip completely empty cells
+Saldrán {0} x {1} celdas (cada una un fotograma).	This gives {0} x {1} cells (each one a frame).
+Ese tamaño de celda no cabe en la imagen.	That cell size doesn't fit the image.
+✓ Importar	✓ Import
+{0} fotogramas importados	{0} frames imported
+Nano imagen - nuevo dibujo	Nano imagen - new image
+Nuevo dibujo	New image
+Cada bloque mide 16 x 16 píxeles.	Each block is 16 x 16 pixels.
+Plantillas	Presets
+{0} x {1} bloques	{0} x {1} blocks
+Ancho (bloques)	Width (blocks)
+Alto (bloques)	Height (blocks)
+Color de fondo del lienzo	Canvas background color
+Transparente (alfa)	Transparent (alpha)
+Color:	Color:
+(clic en el cuadro para elegirlo)	(click the box to pick one)
+✓ Crear	✓ Create
+Rampa de color	Color ramp
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	From color 1 to color 2, starting at palette slot {0}.
+Pasos	Steps
+Mezcla RGB	RGB blend
+Por tono	By hue
+Solo caben {0} colores desde ese hueco.	Only {0} colors fit from that slot.
+✓ Aplicar	✓ Apply
+Idioma / Language	Idioma / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	Changes apply now; system notices and file pickers change after restart.
+Hay cambios sin guardar. ¿Guardarlos?	There are unsaved changes. Save them?
+Desindexar	Unindex
+Editar con su paleta	Edit with its palette
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	This image has indexed colors ({0} colors).\nDo you want to unindex them?\n\nUnindex: you can use any color.\nEdit with its palette: you can only work with that palette.
+¿A cuántos colores quieres indexar el dibujo?	How many colors should the image be indexed to?
+Indexar	Index
+"{0}" ya existe. ¿Sobrescribir?	"{0}" already exists. Overwrite?
+Desindexado: ya puedes usar cualquier color	Unindexed: you can now use any color
+Indexado a {0} colores	Indexed to {0} colors
+Paleta guardada: {0}	Palette saved: {0}
+No se pudo guardar la paleta	Could not save the palette
+Paleta cargada: {0}	Palette loaded: {0}
+No se pudo cargar la paleta	Could not load the palette
+Referencia: {0}	Reference: {0}
+No se pudo abrir la imagen de referencia	Could not open the reference image
+No se pudo abrir el archivo	Could not open the file
+No se pudo cortar la hoja	Could not slice the sheet
+No se pudo abrir la imagen	Could not open the image
+Esta imagen mide {0} x {1} píxeles.	This image is {0} x {1} pixels.
+Tiene más de {0} y menos de {1} píxeles de ancho.	It is more than {0} and less than {1} pixels wide.
+Tiene más de {0} y menos de {1} píxeles de alto.	It is more than {0} and less than {1} pixels tall.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	It won't affect saving or the file, but keep it in mind.
+Guardado: {0}	Saved: {0}
+No se pudo guardar	Could not save
+No se pudo exportar	Could not export
+Exportado: {0}	Exported: {0}
+Exportado: {0} y {1}	Exported: {0} and {1}
+Exportadas {0} imágenes	Exported {0} images
+Dibujo de Nano imagen (*.nano)	Nano imagen drawing (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	Images and drawings (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Nano imagen palette (*.npal)
+La capa está oculta: actívala para usar "{0}"	Layer is hidden: show it to use "{0}"
+el archivo es demasiado grande	the file is too large
+el archivo no declara ningún plugin { ... }	the file doesn't declare any plugin { ... }
+plugin { ... } espera una tabla	plugin { ... } expects a table
+a un plugin le falta name = "..."	a plugin is missing name = "..."
+{0}: place = "{1}" no existe (usa: {2})	{0}: place = "{1}" doesn't exist (use: {2})
+{0}: type debe ser "tool" o "action"	{0}: type must be "tool" or "action"
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: a tool needs press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0}: an action needs run = function() ... end
+{0} tiene que ser una función	{0} must be a function
+No es un archivo de Nano imagen	Not a Nano imagen file
+Archivo de una versión más nueva ({0})	File from a newer version ({0})
+Tamaño no válido	Invalid size
+Paleta indexada no válida	Invalid indexed palette
+La hoja saldría demasiado grande ({0} x {1})	The sheet would be too large ({0} x {1})
+No se pudo escribir PNG	Could not write PNG
+No se pudo escribir PNG indexado	Could not write indexed PNG
+El tamaño de celda no cabe en la imagen	The cell size doesn't fit the image
+No es una paleta de Nano imagen	Not a Nano imagen palette
+Color no válido en la paleta: {0}	Invalid color in palette: {0}
+Formato de imagen no reconocido	Unrecognized image format
+La imagen no está indexada	The image is not indexed
+Hay más de 256 colores distintos: elige cuántos colores quieres	More than 256 distinct colors: choose how many colors you want
+Hay más de 256 colores distintos: desmarca "Indexado"	More than 256 distinct colors: uncheck "Indexed"
+Transformar	Transform
+Pinta recorriendo los colores de la paleta	Paints cycling through the palette colors
+Contorno de 1 px con el color 1 alrededor del dibujo	1 px outline in color 1 around the drawing
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4 shades of green (classic handheld-console palette) in the first palette slots
+Invierte los colores de la capa o de la selección	Inverts the colors of the layer or selection
+Voltea horizontalmente la capa actual de todos los fotogramas	Flips the current layer of every frame horizontally
+Sombra semitransparente abajo a la derecha	Semi-transparent shadow at the bottom right
+Acerca de	About
+Editor de imágenes y sprites gratuito	Free image and sprite editor
+Con la tecnología de:	Powered by:
+Licencias completas en THIRD-PARTY-NOTICES.txt	Full licenses in THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	Link the cell to the previous frame's (the same image lasts longer)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	Extend the cell to the next frame (creates it if needed)
+Separar la celda: copia propia de la imagen	Detach the cell: its own copy of the image
+Interpolar movimiento entre fotogramas	Interpolate motion between frames
+Fotograma {0}: {1} ms	Frame {0}: {1} ms
+Celda mantenida: es la misma imagen que la del fotograma anterior	Held cell: the same image as in the previous frame
+Clic: elegir esta celda	Click: select this cell
+No hay fotograma anterior	There is no previous frame
+Ya está enlazada con la anterior	Already linked to the previous one
+Celda enlazada: comparte imagen con la anterior	Cell linked: shares its image with the previous one
+Ya dura el fotograma siguiente	It already lasts into the next frame
+La celda ya es independiente	The cell is already independent
+Celda separada: ahora tiene su propia imagen	Cell detached: it now has its own image
+La celda de partida está vacía	The starting cell is empty
+No cabe: el movimiento se sale del límite de tamaño	Does not fit: the movement exceeds the size limit
+Interpolados {0} fotogramas	Interpolated {0} frames
+Interpolar movimiento	Interpolate motion
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	The image of the current layer moves little by little up to the end frame.
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	If that frame already has it elsewhere, the movement is worked out automatically.
+Desde el fotograma (el actual)	From frame (the current one)
+Mover en X (píxeles)	Move in X (pixels)
+Mover en Y (píxeles)	Move in Y (pixels)
+Poner también la imagen movida en el fotograma final	Also place the moved image in the end frame
+Pon cuánto se mueve (X o Y distinto de 0)	Set how far it moves (X or Y other than 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Shift+click: range  |  Ctrl+click: add or remove
+Unir con la capa de abajo solo en los fotogramas elegidos	Merge with the layer below only in the chosen frames
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	Flatten: put all visible layers into the current layer, only in the chosen frames
+Capas unidas en {0} fotograma(s)	Layers merged in {0} frame(s)
+No hay otras capas visibles que juntar	There are no other visible layers to merge
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	Note: the target layer has opacity or blending and may look different
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	Move mode: drag the selection. Click it: scale and rotate
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	Squares: scale (Shift = proportional) · Right-drag: rotate · Click selection: exit
+Desarrollado con la ayuda de Claude (Anthropic)	Developed with the help of Claude (Anthropic)

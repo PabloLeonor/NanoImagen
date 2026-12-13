@@ -1,0 +1,345 @@
+Pincel	ブラシ
+Goma de borrar	消しゴム
+Cubo de pintura	塗りつぶし
+Spray	スプレー
+Cuentagotas	スポイト
+Línea	線
+Cuadrado	四角形
+Círculo / óvalo	円 / 楕円
+Triángulo	三角形
+Selección cuadrada	矩形選択
+Selección libre	自由選択
+Varita mágica	魔法の杖
+Mover selección	選択範囲を移動
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	ズーム(クリック: 拡大、右クリック: 縮小、ドラッグ: 範囲にズーム)
+Herramienta de plugin	プラグインツール
+Tiene que quedar al menos una capa	レイヤーは最低1つ必要です
+No hay capa debajo	下にレイヤーがありません
+No hay nada seleccionado	選択範囲がありません
+El portapapeles está vacío	クリップボードが空です
+La capa está oculta	レイヤーが非表示です
+No hay nada que transformar	変形するものがありません
+No hay píxeles de ese color	その色のピクセルがありません
+Nada que deshacer	元に戻す操作がありません
+Nada que rehacer	やり直す操作がありません
+La capa está oculta: actívala para dibujar	レイヤーが非表示です: 表示すると描画できます
+Tiene que quedar al menos un fotograma	フレームは最低1つ必要です
+Añade más fotogramas para animar	アニメーションにはフレームを追加してください
+Lienzo: {0} x {1} px	キャンバス: {0} x {1} px
+Copiado ({0} píxeles)	コピーしました({0}ピクセル)
+Reemplazados {0} píxeles	{0}ピクセルを置換しました
+Rampa de {0} colores desde el hueco {1}	スロット{1}から{0}色のランプ
+Dibujo indexado: desindexa para crear una rampa	インデックスカラー: ランプ作成はインデックス解除が必要です
+La paleta está fijada: desfíjala para crear una rampa	パレット固定中: ランプ作成は固定解除が必要です
+Dibujo indexado: desindexa para cargar otra paleta	インデックスカラー: 別のパレットはインデックス解除後に読み込み
+La paleta está fijada: desfíjala para cargar otra	パレット固定中: 別のパレットは固定解除後に読み込み
+Paleta fijada: el color solo se usa como principal	パレット固定中: 色はメインカラーのみ
+Normal	通常
+Multiplicar	乗算
+Pantalla	スクリーン
+Aclarar	比較(明)
+Oscurecer	比較(暗)
+sin guardar	未保存
+pos {0}	位置 {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3}ブロック)
+zoom {0}x	ズーム {0}x
+capa: {0}	レイヤー: {0}
+Paleta	パレット
+Indexada {0}	インデックス {0}
+Desindexar (vuelve a colores libres)	インデックス解除(自由な色に戻す)
+Indexar: reducir el dibujo a N colores	インデックス化: N色に減色
+Paleta fijada (clic para desbloquear)	パレット固定中(クリックで解除)
+Fijar paleta (impide cambiarla)	パレットを固定(変更を防ぐ)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	スロット {0}  |  クリック: 色1  |  右クリック: 色2  |  ダブルクリック: スロット編集
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	クリック: 色1  |  右クリック: 色2  |  ダブルクリック: 編集
+Página anterior de la paleta	前のパレットページ
+Página siguiente de la paleta	次のパレットページ
+Editar color (con transparencia)	色を編集(透明度あり)
+Intercambiar color 1 y 2	色1と色2を入れ替え
+Guardar paleta	パレットを保存
+Cargar paleta	パレットを読み込み
+Capas (fotograma {0})	レイヤー(フレーム {0})
+Capa {0}	レイヤー {0}
+ copia	 コピー
+Mostrar / ocultar capa	レイヤーの表示/非表示
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	クリック: レイヤー選択  |  ダブルクリック: プロパティ(名前、不透明度、描画モード)
+Nueva capa	新規レイヤー
+Duplicar capa	レイヤーを複製
+Borrar capa	レイヤーを削除
+Subir capa	レイヤーを上へ
+Bajar capa	レイヤーを下へ
+Unir con la capa de abajo	下のレイヤーと結合
+Propiedades de la capa: nombre, opacidad, mezcla	レイヤープロパティ: 名前、不透明度、描画モード
+Imagen de referencia para calcar	トレース用の参照画像
+Nuevo dibujo (Ctrl+N)	新規作成(Ctrl+N)
+Abrir (Ctrl+O)	開く(Ctrl+O)
+Guardar (Ctrl+S)	保存(Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	名前を付けて保存…(Ctrl+Shift+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	画像・スプライトシート・コードを書き出し(Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	スプライトシートを読み込み(画像をフレームに分割)
+Deshacer (Ctrl+Z)	元に戻す(Ctrl+Z)
+Rehacer (Ctrl+Y)	やり直し(Ctrl+Y)
+Alejar (-)	縮小(-)
+Acercar (+)	拡大(+)
+Ajustar el dibujo a la ventana	画像をウィンドウに合わせる
+Rejilla de píxeles	ピクセルグリッド
+Rejilla de bloques de 16x16	16x16ブロックグリッド
+apagado	オフ
+1 fotograma antes y después	前後1フレーム
+2 fotogramas antes y después	前後2フレーム
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	オニオンスキン(残像フレーム): {0} - クリックで切替
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	タイリングモード: 絵を繰り返し表示し、端から反対側へ描画
+Tema de colores (claro, oscuro o personalizado)	カラーテーマ(ライト、ダーク、カスタム)
+Plugins (Lua): ver los cargados y recargarlos	プラグイン(Lua): 読み込み済みの表示と再読み込み
+Idioma	言語 / Language
+Grosor: {0}	太さ: {0}
+Menos grosor ([)	細くする([)
+Más grosor (])	太くする(])
+Formas	図形
+Solo contorno	輪郭のみ
+Solo relleno	塗りのみ
+Contorno y relleno	輪郭と塗り
+Tolerancia varita: {0}	魔法の杖の許容値: {0}
+Menos tolerancia	許容値を下げる
+Más tolerancia	許容値を上げる
+Simetría y tramado	対称とディザ
+Simetría horizontal (espejo izquierda-derecha)	水平対称(左右ミラー)
+Simetría vertical (espejo arriba-abajo)	垂直対称(上下ミラー)
+Tramado: {0} (clic para cambiar)	ディザ: {0}(クリックで切替)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	変形(選択範囲またはレイヤー)
+Voltear horizontalmente	左右反転
+Voltear verticalmente	上下反転
+Girar 90° a la derecha	右に90°回転
+Girar 90° a la izquierda	左に90°回転
+Escalar x2	2倍に拡大
+Escalar a la mitad	半分に縮小
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	色1を色2に置換(魔法の杖の許容値を使用)
+Crear una rampa de color 1 a color 2 en la paleta	色1から色2へのランプをパレットに作成
+Vista previa: {0}	プレビュー: {0}
+Vista previa	プレビュー
+ (herramienta de plugin)	 (プラグインツール)
+ (plugin)	 (プラグイン)
+Fondo	背景
+Paneles	パネル
+Botones	ボタン
+Botón con el ratón encima	ホバー時のボタン
+Botón activo	アクティブなボタン
+Texto del botón activo	アクティブボタンの文字
+Bordes	枠線
+Texto	文字
+Texto atenuado	薄い文字
+Fondo del lienzo	キャンバス背景
+Rejilla de bloques	ブロックグリッド
+Avisos	通知
+Cajas de texto	テキストボックス
+Barra de estado	ステータスバー
+Fotogramas ({0})  -  cada uno con sus capas	フレーム({0})  -  それぞれにレイヤーあり
+Nuevo fotograma	新規フレーム
+Duplicar fotograma	フレームを複製
+Borrar fotograma	フレームを削除
+Mover fotograma a la izquierda	フレームを左へ移動
+Mover fotograma a la derecha	フレームを右へ移動
+Parar animación (Espacio)	アニメーション停止(スペース)
+Animar (Espacio)	アニメーション再生(スペース)
+Menos retardo del fotograma	フレームの遅延を減らす
+Más retardo del fotograma	フレームの遅延を増やす
+Nueva etiqueta de animación (rango de fotogramas)	新規アニメーションタグ(フレーム範囲)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	クリック: このアニメーションのみ表示して移動  |  右クリック: 編集または削除
+Plugins (Lua)	プラグイン(Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	これらのフォルダ内の.luaファイル(起動時または再読み込みで読み込み):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	プラグインはまだありません。.luaファイルをいずれかのフォルダにコピーして再読み込みを押してください。
+↻ Recargar	↻ 再読み込み
+Volver a leer las carpetas de plugins	プラグインフォルダを再読み込み
+✓ Cerrar	✓ 閉じる
+{0} bloques	{0}ブロック
+Nueva etiqueta de animación	新規アニメーションタグ
+Etiqueta de animación	アニメーションタグ
+Nombre (por ejemplo: andar, saltar)	名前(例: 歩く、ジャンプ)
+Desde el fotograma	開始フレーム
+Hasta el fotograma	終了フレーム
+etiqueta	タグ
+🗑 Borrar	🗑 削除
+✓ Aceptar	✓ OK
+✗ Cancelar	✗ キャンセル
+PNG indexado (paleta)	インデックスPNG(パレット)
+GIF animado	アニメGIF
+Hoja de sprites + JSON	スプライトシート + JSON
+Exportar	書き出し
+Imagen	画像
+Código	コード
+Indexado (paleta + índices)	インデックス(パレット+インデックス値)
+Indexado: solo para código	インデックス: コード専用
+Dibujo indexado: se guarda	インデックス画像: 保存時に
+con su paleta ({0} colores).	パレット({0}色)を含みます。
+Colores tal cual (máx. 256)	そのままの色(最大256)
+Reducir a	減色
+Reducir a {0} colores	{0}色に減色
+Columnas	列数
+Separación	間隔
+Hay {0} fotogramas:	{0}フレームあります:
+PNG/JPG: un archivo por	PNG/JPG: フレームごとに
+fotograma, "nombre (fotograma x)".	1ファイル「名前 (フレーム x)」。
+GIF: una sola animación.	GIF: 1つのアニメーション。
+✓ Exportar	✓ 書き出し
+Texto (string)	テキスト(文字列)
+C (struct)	C (構造体)
+C++ (objeto)	C++ (オブジェクト)
+Python (objeto)	Python (オブジェクト)
+Java (objeto)	Java (オブジェクト)
+Kotlin (objeto)	Kotlin (オブジェクト)
+JavaScript (objeto)	JavaScript (オブジェクト)
+Imagen de referencia	参照画像
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	描画の下に表示する半透明の画像(トレース用)。ファイルには保存されません。
+📂 Cargar imagen...	📂 画像を読み込み...
+Elegir la imagen	画像を選択
+🗑 Quitar	🗑 削除
+Quitar la referencia	参照を削除
+Mostrar	表示
+Opacidad: {0} %	不透明度: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px(キャンバスに合わせます)
+Todavía no hay ninguna imagen cargada.	画像はまだ読み込まれていません。
+Elegir color	色を選択
+Antes	変更前
+Ahora	変更後
+Hex	Hex
+Tema de la interfaz	インターフェーステーマ
+Plantilla	テンプレート
+◐ Oscuro	◐ ダーク
+◐ Claro	◐ ライト
+(personalizado)	(カスタム)
+Pulsa un cuadro para cambiar ese color:	四角をクリックして色を変更:
+Propiedades de la capa	レイヤープロパティ
+Nombre	名前
+Modo de mezcla	描画モード
+Importar hoja de sprites	スプライトシートを読み込み
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	画像は {0} x {1} px です。同じ大きさのセルに分割します。
+Ancho de celda	セルの幅
+Alto de celda	セルの高さ
+Saltar las celdas totalmente vacías	完全に空のセルをスキップ
+Saldrán {0} x {1} celdas (cada una un fotograma).	{0} x {1}セルになります(各セルが1フレーム)。
+Ese tamaño de celda no cabe en la imagen.	このセルサイズは画像に収まりません。
+✓ Importar	✓ 読み込み
+{0} fotogramas importados	{0}フレームを読み込みました
+Nano imagen - nuevo dibujo	Nano imagen - 新規作成
+Nuevo dibujo	新規作成
+Cada bloque mide 16 x 16 píxeles.	1ブロックは16 x 16ピクセルです。
+Plantillas	テンプレート
+{0} x {1} bloques	{0} x {1}ブロック
+Ancho (bloques)	幅(ブロック)
+Alto (bloques)	高さ(ブロック)
+Color de fondo del lienzo	キャンバスの背景色
+Transparente (alfa)	透明(アルファ)
+Color:	色:
+(clic en el cuadro para elegirlo)	(四角をクリックして選択)
+✓ Crear	✓ 作成
+Rampa de color	カラーランプ
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	色1から色2まで、パレットのスロット{0}から開始。
+Pasos	ステップ数
+Mezcla RGB	RGB混合
+Por tono	色相順
+Solo caben {0} colores desde ese hueco.	そのスロットからは{0}色までです。
+✓ Aplicar	✓ 適用
+Idioma / Language	言語 / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	変更は即時に反映されます。システム通知とファイル選択は再起動後に変わります。
+Hay cambios sin guardar. ¿Guardarlos?	未保存の変更があります。保存しますか?
+Desindexar	インデックス解除
+Editar con su paleta	パレットのまま編集
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	この画像はインデックスカラーです({0}色)。\nインデックスを解除しますか?\n\nインデックス解除: 好きな色を使えます。\nパレットのまま編集: そのパレットのみ使えます。
+¿A cuántos colores quieres indexar el dibujo?	何色にインデックス化しますか?
+Indexar	インデックス化
+"{0}" ya existe. ¿Sobrescribir?	"{0}" は既に存在します。上書きしますか?
+Desindexado: ya puedes usar cualquier color	インデックス解除しました: 好きな色を使えます
+Indexado a {0} colores	{0}色にインデックス化しました
+Paleta guardada: {0}	パレットを保存しました: {0}
+No se pudo guardar la paleta	パレットを保存できませんでした
+Paleta cargada: {0}	パレットを読み込みました: {0}
+No se pudo cargar la paleta	パレットを読み込めませんでした
+Referencia: {0}	参照: {0}
+No se pudo abrir la imagen de referencia	参照画像を開けませんでした
+No se pudo abrir el archivo	ファイルを開けませんでした
+No se pudo cortar la hoja	シートを分割できませんでした
+No se pudo abrir la imagen	画像を開けませんでした
+Esta imagen mide {0} x {1} píxeles.	この画像は {0} x {1} ピクセルです。
+Tiene más de {0} y menos de {1} píxeles de ancho.	幅は{0}超{1}未満です。
+Tiene más de {0} y menos de {1} píxeles de alto.	高さは{0}超{1}未満です。
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	保存やファイルには影響しませんが、念頭に置いてください。
+Guardado: {0}	保存しました: {0}
+No se pudo guardar	保存できませんでした
+No se pudo exportar	書き出せませんでした
+Exportado: {0}	書き出しました: {0}
+Exportado: {0} y {1}	書き出しました: {0} と {1}
+Exportadas {0} imágenes	{0}枚の画像を書き出しました
+Dibujo de Nano imagen (*.nano)	Nano imagen の絵 (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	画像と絵 (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Nano imagen のパレット (*.npal)
+La capa está oculta: actívala para usar "{0}"	レイヤーが非表示です: "{0}" を使うには表示してください
+el archivo es demasiado grande	ファイルが大きすぎます
+el archivo no declara ningún plugin { ... }	ファイルにプラグイン宣言 { ... } がありません
+plugin { ... } espera una tabla	plugin { ... } にはテーブルが必要です
+a un plugin le falta name = "..."	name = "..." がないプラグインがあります
+{0}: place = "{1}" no existe (usa: {2})	{0}: place = "{1}" は存在しません(使用可能: {2})
+{0}: type debe ser "tool" o "action"	{0}: type は "tool" か "action" にしてください
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: ツールには press = function(x, y, btn) ... end が必要です
+{0}: una acción necesita run = function() ... end	{0}: アクションには run = function() ... end が必要です
+{0} tiene que ser una función	{0} は関数にしてください
+No es un archivo de Nano imagen	Nano imagen のファイルではありません
+Archivo de una versión más nueva ({0})	新しいバージョンのファイルです({0})
+Tamaño no válido	無効なサイズです
+Paleta indexada no válida	無効なインデックスパレットです
+La hoja saldría demasiado grande ({0} x {1})	シートが大きすぎます({0} x {1})
+No se pudo escribir PNG	PNGを書き込めませんでした
+No se pudo escribir PNG indexado	インデックスPNGを書き込めませんでした
+El tamaño de celda no cabe en la imagen	セルサイズが画像に収まりません
+No es una paleta de Nano imagen	Nano imagen のパレットではありません
+Color no válido en la paleta: {0}	パレットに無効な色があります: {0}
+Formato de imagen no reconocido	認識できない画像形式です
+La imagen no está indexada	画像がインデックス化されていません
+Hay más de 256 colores distintos: elige cuántos colores quieres	256色を超える色があります: 色数を選んでください
+Hay más de 256 colores distintos: desmarca "Indexado"	256色を超える色があります: "インデックス" のチェックを外してください
+Transformar	変形
+Pinta recorriendo los colores de la paleta	パレットの色を順に使って描く
+Contorno de 1 px con el color 1 alrededor del dibujo	色1で絵の周りに1pxの輪郭をつける
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4色の緑(携帯ゲーム機風の定番パレット)をパレットの先頭に設定
+Invierte los colores de la capa o de la selección	レイヤーまたは選択範囲の色を反転
+Voltea horizontalmente la capa actual de todos los fotogramas	全フレームの現在のレイヤーを左右反転
+Sombra semitransparente abajo a la derecha	右下に半透明の影をつける
+Acerca de	このソフトについて
+Editor de imágenes y sprites gratuito	無料の画像・スプライトエディタ
+Con la tecnología de:	使用技術:
+Licencias completas en THIRD-PARTY-NOTICES.txt	ライセンス全文: THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	セルを前のフレームのセルにリンク(同じ画像が長く続く)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	セルを次のフレームに延長(必要なら作成)
+Separar la celda: copia propia de la imagen	セルを分離:画像の独自のコピーを持つ
+Interpolar movimiento entre fotogramas	フレーム間のモーション補間
+Fotograma {0}: {1} ms	フレーム {0}: {1} ms
+Celda mantenida: es la misma imagen que la del fotograma anterior	保持セル:前のフレームと同じ画像
+Clic: elegir esta celda	クリック:このセルを選択
+No hay fotograma anterior	前のフレームがありません
+Ya está enlazada con la anterior	すでに前のセルにリンクされています
+Celda enlazada: comparte imagen con la anterior	セルをリンクしました:前のセルと画像を共有します
+Ya dura el fotograma siguiente	すでに次のフレームまで続いています
+La celda ya es independiente	セルはすでに独立しています
+Celda separada: ahora tiene su propia imagen	セルを分離しました:独自の画像を持ちます
+La celda de partida está vacía	開始セルが空です
+No cabe: el movimiento se sale del límite de tamaño	収まりません:動きがサイズの上限を超えています
+Interpolados {0} fotogramas	{0} フレームを補間しました
+Interpolar movimiento	モーション補間
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	現在のレイヤーの画像が、最後のフレームまで少しずつ動きます。
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	そのフレームで画像がすでに別の位置にあれば、動きは自動で求まります。
+Desde el fotograma (el actual)	開始フレーム(現在)
+Mover en X (píxeles)	X方向の移動(ピクセル)
+Mover en Y (píxeles)	Y方向の移動(ピクセル)
+Poner también la imagen movida en el fotograma final	移動後の画像を最後のフレームにも置く
+Pon cuánto se mueve (X o Y distinto de 0)	移動量を入力してください(XまたはYが0以外)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Shift+クリック:範囲  |  Ctrl+クリック:追加/解除
+Unir con la capa de abajo solo en los fotogramas elegidos	選択したフレームでのみ下のレイヤーと結合
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	統合:選択したフレームでのみ、表示中のすべてのレイヤーを現在のレイヤーにまとめる
+Capas unidas en {0} fotograma(s)	{0} フレームでレイヤーを結合しました
+No hay otras capas visibles que juntar	結合できる他の表示レイヤーがありません
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	注意:対象レイヤーに不透明度または合成モードがあるため、見た目が変わる場合があります
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	移動モード:選択範囲をドラッグ。クリック:拡大縮小と回転
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	四角:拡大縮小(Shift = 比率固定)· 右ドラッグ:回転 · 選択範囲クリック:終了
+Desarrollado con la ayuda de Claude (Anthropic)	Claude(Anthropic)の協力で開発

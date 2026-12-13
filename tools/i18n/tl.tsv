@@ -1,0 +1,345 @@
+Pincel	Brush
+Goma de borrar	Pambura
+Cubo de pintura	Paint bucket
+Spray	Spray
+Cuentagotas	Color picker
+Línea	Linya
+Cuadrado	Parisukat
+Círculo / óvalo	Bilog / oval
+Triángulo	Tatsulok
+Selección cuadrada	Pagpili ng parisukat
+Selección libre	Malayang pagpili
+Varita mágica	Magic wand
+Mover selección	Ilipat ang pili
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	Zoom (click: palapit, kanan: palayo, drag: zoom sa lugar)
+Herramienta de plugin	Tool ng plugin
+Tiene que quedar al menos una capa	Dapat may natitirang kahit isang layer
+No hay capa debajo	Walang layer sa ilalim
+No hay nada seleccionado	Walang napili
+El portapapeles está vacío	Walang laman ang clipboard
+La capa está oculta	Nakatago ang layer
+No hay nada que transformar	Walang ite-transform
+No hay píxeles de ese color	Walang pixel na may ganoong kulay
+Nada que deshacer	Walang ia-undo
+Nada que rehacer	Walang ire-redo
+La capa está oculta: actívala para dibujar	Nakatago ang layer: ipakita para makaguhit
+Tiene que quedar al menos un fotograma	Dapat may natitirang kahit isang frame
+Añade más fotogramas para animar	Magdagdag ng frame para mag-animate
+Lienzo: {0} x {1} px	Canvas: {0} x {1} px
+Copiado ({0} píxeles)	Nakopya ({0} pixel)
+Reemplazados {0} píxeles	Napalitan ang {0} pixel
+Rampa de {0} colores desde el hueco {1}	Ramp na {0} kulay mula slot {1}
+Dibujo indexado: desindexa para crear una rampa	Naka-index ang drawing: i-unindex para gumawa ng ramp
+La paleta está fijada: desfíjala para crear una rampa	Naka-lock ang palette: i-unlock para gumawa ng ramp
+Dibujo indexado: desindexa para cargar otra paleta	Naka-index ang drawing: i-unindex para mag-load ng ibang palette
+La paleta está fijada: desfíjala para cargar otra	Naka-lock ang palette: i-unlock para mag-load ng iba
+Paleta fijada: el color solo se usa como principal	Naka-lock ang palette: pangunahing kulay lang ang magagamit
+Normal	Normal
+Multiplicar	Multiply
+Pantalla	Screen
+Aclarar	Lighten
+Oscurecer	Darken
+sin guardar	di pa na-save
+pos {0}	pos {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} block)
+zoom {0}x	zoom {0}x
+capa: {0}	layer: {0}
+Paleta	Palette
+Indexada {0}	Naka-index {0}
+Desindexar (vuelve a colores libres)	I-unindex (libreng kulay)
+Indexar: reducir el dibujo a N colores	I-index: gawing N kulay ang drawing
+Paleta fijada (clic para desbloquear)	Naka-lock ang palette (click para i-unlock)
+Fijar paleta (impide cambiarla)	I-lock ang palette (bawal baguhin)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	Slot {0}  |  click: kulay 1  |  kanan: kulay 2  |  double click: i-edit ang slot
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	Click: kulay 1  |  kanan: kulay 2  |  double click: i-edit
+Página anterior de la paleta	Naunang page ng palette
+Página siguiente de la paleta	Susunod na page ng palette
+Editar color (con transparencia)	I-edit ang kulay (may transparency)
+Intercambiar color 1 y 2	Palitan ang kulay 1 at 2
+Guardar paleta	I-save ang palette
+Cargar paleta	I-load ang palette
+Capas (fotograma {0})	Mga layer (frame {0})
+Capa {0}	Layer {0}
+ copia	 kopya
+Mostrar / ocultar capa	Ipakita / itago ang layer
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	Click: pumili ng layer  |  double click: properties (pangalan, opacity, blend)
+Nueva capa	Bagong layer
+Duplicar capa	I-duplicate ang layer
+Borrar capa	Burahin ang layer
+Subir capa	Itaas ang layer
+Bajar capa	Ibaba ang layer
+Unir con la capa de abajo	Isama sa layer sa ilalim
+Propiedades de la capa: nombre, opacidad, mezcla	Properties ng layer: pangalan, opacity, blend
+Imagen de referencia para calcar	Reference image para i-trace
+Nuevo dibujo (Ctrl+N)	Bagong drawing (Ctrl+N)
+Abrir (Ctrl+O)	Buksan (Ctrl+O)
+Guardar (Ctrl+S)	I-save (Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	I-save bilang… (Ctrl+Shift+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	I-export ang image, sprite sheet o code (Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	I-import ang sprite sheet (hinihiwa sa frame)
+Deshacer (Ctrl+Z)	I-undo (Ctrl+Z)
+Rehacer (Ctrl+Y)	I-redo (Ctrl+Y)
+Alejar (-)	Zoom out (-)
+Acercar (+)	Zoom in (+)
+Ajustar el dibujo a la ventana	I-fit ang drawing sa window
+Rejilla de píxeles	Pixel grid
+Rejilla de bloques de 16x16	16x16 block grid
+apagado	off
+1 fotograma antes y después	1 frame bago at pagkatapos
+2 fotogramas antes y después	2 frame bago at pagkatapos
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	Onion skin (ghost frame): {0} - click para palitan
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	Tile mode: inuulit ang drawing at lumalabas sa kabilang gilid kapag nagpinta
+Tema de colores (claro, oscuro o personalizado)	Color theme (light, dark o custom)
+Plugins (Lua): ver los cargados y recargarlos	Mga plugin (Lua): tingnan at i-reload
+Idioma	Wika / Language
+Grosor: {0}	Kapal: {0}
+Menos grosor ([)	Mas manipis ([)
+Más grosor (])	Mas makapal (])
+Formas	Mga hugis
+Solo contorno	Outline lang
+Solo relleno	Fill lang
+Contorno y relleno	Outline at fill
+Tolerancia varita: {0}	Tolerance ng wand: {0}
+Menos tolerancia	Mas mababang tolerance
+Más tolerancia	Mas mataas na tolerance
+Simetría y tramado	Symmetry at dithering
+Simetría horizontal (espejo izquierda-derecha)	Horizontal symmetry (mirror kaliwa-kanan)
+Simetría vertical (espejo arriba-abajo)	Vertical symmetry (mirror taas-baba)
+Tramado: {0} (clic para cambiar)	Dithering: {0} (click para palitan)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	I-transform (pili o layer)
+Voltear horizontalmente	I-flip nang pahalang
+Voltear verticalmente	I-flip nang patayo
+Girar 90° a la derecha	I-rotate 90° pakanan
+Girar 90° a la izquierda	I-rotate 90° pakaliwa
+Escalar x2	I-scale x2
+Escalar a la mitad	I-scale ng kalahati
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	Palitan ang kulay 1 ng kulay 2 (gamit ang tolerance ng wand)
+Crear una rampa de color 1 a color 2 en la paleta	Gumawa ng ramp mula kulay 1 hanggang 2 sa palette
+Vista previa: {0}	Preview: {0}
+Vista previa	Preview
+ (herramienta de plugin)	 (tool ng plugin)
+ (plugin)	 (plugin)
+Fondo	Background
+Paneles	Mga panel
+Botones	Mga button
+Botón con el ratón encima	Button kapag hover
+Botón activo	Aktibong button
+Texto del botón activo	Text ng aktibong button
+Bordes	Mga border
+Texto	Text
+Texto atenuado	Malabong text
+Fondo del lienzo	Background ng canvas
+Rejilla de bloques	Block grid
+Avisos	Mga abiso
+Cajas de texto	Mga textbox
+Barra de estado	Status bar
+Fotogramas ({0})  -  cada uno con sus capas	Mga frame ({0})  -  bawat isa may sariling layer
+Nuevo fotograma	Bagong frame
+Duplicar fotograma	I-duplicate ang frame
+Borrar fotograma	Burahin ang frame
+Mover fotograma a la izquierda	Ilipat ang frame pakaliwa
+Mover fotograma a la derecha	Ilipat ang frame pakanan
+Parar animación (Espacio)	Ihinto ang animation (Space)
+Animar (Espacio)	I-play ang animation (Space)
+Menos retardo del fotograma	Mas maikling delay ng frame
+Más retardo del fotograma	Mas mahabang delay ng frame
+Nueva etiqueta de animación (rango de fotogramas)	Bagong animation tag (saklaw ng frame)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	Click: ipakita lang ito at pumunta rito  |  kanan: i-edit o burahin
+Plugins (Lua)	Mga plugin (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	Mga .lua file sa mga folder na ito (nilo-load sa pagbukas o sa Reload):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	Wala pang plugin. Kopyahin ang .lua file sa isa sa mga folder na iyon at pindutin ang Reload.
+↻ Recargar	↻ I-reload
+Volver a leer las carpetas de plugins	Basahin muli ang mga folder ng plugin
+✓ Cerrar	✓ Isara
+{0} bloques	{0} block
+Nueva etiqueta de animación	Bagong animation tag
+Etiqueta de animación	Animation tag
+Nombre (por ejemplo: andar, saltar)	Pangalan (hal. lakad, talon)
+Desde el fotograma	Mula frame
+Hasta el fotograma	Hanggang frame
+etiqueta	tag
+🗑 Borrar	🗑 Burahin
+✓ Aceptar	✓ OK
+✗ Cancelar	✗ Kanselahin
+PNG indexado (paleta)	Naka-index na PNG (palette)
+GIF animado	Animated GIF
+Hoja de sprites + JSON	Sprite sheet + JSON
+Exportar	I-export
+Imagen	Image
+Código	Code
+Indexado (paleta + índices)	Naka-index (palette + index)
+Indexado: solo para código	Naka-index: para sa code lang
+Dibujo indexado: se guarda	Naka-index na drawing: sine-save
+con su paleta ({0} colores).	kasama ang palette ({0} kulay).
+Colores tal cual (máx. 256)	Mga kulay as is (max 256)
+Reducir a	Bawasan sa
+Reducir a {0} colores	Bawasan sa {0} kulay
+Columnas	Column
+Separación	Pagitan
+Hay {0} fotogramas:	May {0} frame:
+PNG/JPG: un archivo por	PNG/JPG: isang file bawat
+fotograma, "nombre (fotograma x)".	frame, "pangalan (frame x)".
+GIF: una sola animación.	GIF: isang animation lang.
+✓ Exportar	✓ I-export
+Texto (string)	Text (string)
+C (struct)	C (struct)
+C++ (objeto)	C++ (object)
+Python (objeto)	Python (object)
+Java (objeto)	Java (object)
+Kotlin (objeto)	Kotlin (object)
+JavaScript (objeto)	JavaScript (object)
+Imagen de referencia	Reference image
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	Semitransparent na image sa ilalim ng drawing para i-trace. Hindi sine-save sa file.
+📂 Cargar imagen...	📂 Mag-load ng image...
+Elegir la imagen	Pumili ng image
+🗑 Quitar	🗑 Alisin
+Quitar la referencia	Alisin ang reference
+Mostrar	Ipakita
+Opacidad: {0} %	Opacity: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (aangkop sa canvas)
+Todavía no hay ninguna imagen cargada.	Wala pang naka-load na image.
+Elegir color	Pumili ng kulay
+Antes	Dati
+Ahora	Ngayon
+Hex	Hex
+Tema de la interfaz	Theme ng interface
+Plantilla	Preset
+◐ Oscuro	◐ Madilim
+◐ Claro	◐ Maliwanag
+(personalizado)	(custom)
+Pulsa un cuadro para cambiar ese color:	Pindutin ang kahon para palitan ang kulay:
+Propiedades de la capa	Properties ng layer
+Nombre	Pangalan
+Modo de mezcla	Blend mode
+Importar hoja de sprites	I-import ang sprite sheet
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	Ang image ay {0} x {1} px. Hihiwain sa magkakaparehong cell.
+Ancho de celda	Lapad ng cell
+Alto de celda	Taas ng cell
+Saltar las celdas totalmente vacías	Laktawan ang mga walang laman na cell
+Saldrán {0} x {1} celdas (cada una un fotograma).	Magiging {0} x {1} cell (bawat isa ay frame).
+Ese tamaño de celda no cabe en la imagen.	Hindi kasya sa image ang laki ng cell.
+✓ Importar	✓ I-import
+{0} fotogramas importados	{0} frame ang na-import
+Nano imagen - nuevo dibujo	Nano imagen - bagong drawing
+Nuevo dibujo	Bagong drawing
+Cada bloque mide 16 x 16 píxeles.	Ang bawat block ay 16 x 16 pixel.
+Plantillas	Mga preset
+{0} x {1} bloques	{0} x {1} block
+Ancho (bloques)	Lapad (block)
+Alto (bloques)	Taas (block)
+Color de fondo del lienzo	Kulay ng background ng canvas
+Transparente (alfa)	Transparent (alpha)
+Color:	Kulay:
+(clic en el cuadro para elegirlo)	(click ang kahon para pumili)
+✓ Crear	✓ Gumawa
+Rampa de color	Color ramp
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	Mula kulay 1 hanggang kulay 2, simula sa slot {0} ng palette.
+Pasos	Mga hakbang
+Mezcla RGB	RGB blend
+Por tono	Ayon sa hue
+Solo caben {0} colores desde ese hueco.	{0} kulay lang ang kasya mula sa slot na iyon.
+✓ Aplicar	✓ I-apply
+Idioma / Language	Wika / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	Agad na ilalapat ang pagbabago; magbabago ang mga system alert at file picker sa restart.
+Hay cambios sin guardar. ¿Guardarlos?	May mga hindi pa na-save na pagbabago. I-save?
+Desindexar	I-unindex
+Editar con su paleta	I-edit gamit ang palette
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	Naka-index ang mga kulay ng image na ito ({0} kulay).\nI-unindex ba?\n\nI-unindex: magagamit ang anumang kulay.\nI-edit gamit ang palette: palette lang na iyon ang magagamit.
+¿A cuántos colores quieres indexar el dibujo?	Ilang kulay ang gusto mong i-index ng drawing?
+Indexar	I-index
+"{0}" ya existe. ¿Sobrescribir?	Umiiral na ang "{0}". I-overwrite?
+Desindexado: ya puedes usar cualquier color	Na-unindex: magagamit na ang anumang kulay
+Indexado a {0} colores	Na-index sa {0} kulay
+Paleta guardada: {0}	Na-save ang palette: {0}
+No se pudo guardar la paleta	Hindi na-save ang palette
+Paleta cargada: {0}	Na-load ang palette: {0}
+No se pudo cargar la paleta	Hindi na-load ang palette
+Referencia: {0}	Reference: {0}
+No se pudo abrir la imagen de referencia	Hindi mabuksan ang reference image
+No se pudo abrir el archivo	Hindi mabuksan ang file
+No se pudo cortar la hoja	Hindi nahiwa ang sheet
+No se pudo abrir la imagen	Hindi mabuksan ang image
+Esta imagen mide {0} x {1} píxeles.	Ang image na ito ay {0} x {1} pixel.
+Tiene más de {0} y menos de {1} píxeles de ancho.	Mahigit {0} at wala pang {1} pixel ang lapad.
+Tiene más de {0} y menos de {1} píxeles de alto.	Mahigit {0} at wala pang {1} pixel ang taas.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	Hindi ito makakaapekto sa pag-save o sa file, pero dapat tandaan.
+Guardado: {0}	Na-save: {0}
+No se pudo guardar	Hindi na-save
+No se pudo exportar	Hindi na-export
+Exportado: {0}	Na-export: {0}
+Exportado: {0} y {1}	Na-export: {0} at {1}
+Exportadas {0} imágenes	{0} image ang na-export
+Dibujo de Nano imagen (*.nano)	Drawing ng Nano imagen (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	Mga image at drawing (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Palette ng Nano imagen (*.npal)
+La capa está oculta: actívala para usar "{0}"	Nakatago ang layer: ipakita para magamit ang "{0}"
+el archivo es demasiado grande	masyadong malaki ang file
+el archivo no declara ningún plugin { ... }	walang idineklarang plugin { ... } ang file
+plugin { ... } espera una tabla	plugin { ... } ay umaasa ng table
+a un plugin le falta name = "..."	kulang ang name = "..." ng isang plugin
+{0}: place = "{1}" no existe (usa: {2})	{0}: walang place = "{1}" (gamitin: {2})
+{0}: type debe ser "tool" o "action"	{0}: ang type ay dapat "tool" o "action"
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: kailangan ng tool ng press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0}: kailangan ng action ng run = function() ... end
+{0} tiene que ser una función	{0} ay dapat function
+No es un archivo de Nano imagen	Hindi ito file ng Nano imagen
+Archivo de una versión más nueva ({0})	File mula sa mas bagong bersyon ({0})
+Tamaño no válido	Di-wastong laki
+Paleta indexada no válida	Di-wastong indexed palette
+La hoja saldría demasiado grande ({0} x {1})	Masyadong malaki ang sheet ({0} x {1})
+No se pudo escribir PNG	Hindi maisulat ang PNG
+No se pudo escribir PNG indexado	Hindi maisulat ang indexed PNG
+El tamaño de celda no cabe en la imagen	Hindi kasya sa image ang laki ng cell
+No es una paleta de Nano imagen	Hindi ito palette ng Nano imagen
+Color no válido en la paleta: {0}	Di-wastong kulay sa palette: {0}
+Formato de imagen no reconocido	Hindi kilalang format ng image
+La imagen no está indexada	Hindi naka-index ang image
+Hay más de 256 colores distintos: elige cuántos colores quieres	Mahigit 256 ang magkakaibang kulay: pumili kung ilan
+Hay más de 256 colores distintos: desmarca "Indexado"	Mahigit 256 ang magkakaibang kulay: alisin ang tsek sa "Indexado"
+Transformar	I-transform
+Pinta recorriendo los colores de la paleta	Pinta gamit ang mga kulay ng palette nang paikot
+Contorno de 1 px con el color 1 alrededor del dibujo	1 px na outline sa kulay 1 sa paligid ng drawing
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4 shade ng berde (klasikong palette ng handheld console) sa unang mga slot ng palette
+Invierte los colores de la capa o de la selección	Binabaligtad ang mga kulay ng layer o ng pili
+Voltea horizontalmente la capa actual de todos los fotogramas	Pahalang na binabaligtad ang kasalukuyang layer ng bawat frame
+Sombra semitransparente abajo a la derecha	Semi-transparent na anino sa kanang ibaba
+Acerca de	Tungkol sa
+Editor de imágenes y sprites gratuito	Libreng editor ng larawan at sprite
+Con la tecnología de:	Pinapatakbo ng:
+Licencias completas en THIRD-PARTY-NOTICES.txt	Buong lisensya sa THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	I-link ang cell sa nakaraang frame (mas tumatagal ang parehong larawan)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	Palawakin ang cell sa susunod na frame (gagawa kung kailangan)
+Separar la celda: copia propia de la imagen	Ihiwalay ang cell: sariling kopya ng larawan
+Interpolar movimiento entre fotogramas	I-interpolate ang galaw sa pagitan ng mga frame
+Fotograma {0}: {1} ms	Frame {0}: {1} ms
+Celda mantenida: es la misma imagen que la del fotograma anterior	Hawak na cell: kapareho ng larawan sa nakaraang frame
+Clic: elegir esta celda	Click: piliin ang cell na ito
+No hay fotograma anterior	Walang nakaraang frame
+Ya está enlazada con la anterior	Naka-link na sa nauna
+Celda enlazada: comparte imagen con la anterior	Na-link ang cell: kapareho ng larawan ng nauna
+Ya dura el fotograma siguiente	Tumatagal na ito hanggang sa susunod na frame
+La celda ya es independiente	Malaya na ang cell
+Celda separada: ahora tiene su propia imagen	Naihiwalay ang cell: may sarili na itong larawan
+La celda de partida está vacía	Walang laman ang panimulang cell
+No cabe: el movimiento se sale del límite de tamaño	Hindi kasya: lampas ang galaw sa limitasyon ng laki
+Interpolados {0} fotogramas	{0} frame ang na-interpolate
+Interpolar movimiento	I-interpolate ang galaw
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	Unti-unting gumagalaw ang larawan ng kasalukuyang layer hanggang sa huling frame.
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	Kung nasa ibang lugar na ito sa frame na iyon, awtomatikong makukuha ang galaw.
+Desde el fotograma (el actual)	Mula sa frame (kasalukuyan)
+Mover en X (píxeles)	Ilipat sa X (pixel)
+Mover en Y (píxeles)	Ilipat sa Y (pixel)
+Poner también la imagen movida en el fotograma final	Ilagay rin ang nailipat na larawan sa huling frame
+Pon cuánto se mueve (X o Y distinto de 0)	Ilagay kung gaano kalayo ang galaw (X o Y na hindi 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Shift+click: saklaw  |  Ctrl+click: magdagdag o mag-alis
+Unir con la capa de abajo solo en los fotogramas elegidos	Pagsamahin sa layer sa ibaba sa mga napiling frame lang
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	I-flatten: pagsamahin ang lahat ng nakikitang layer sa kasalukuyang layer, sa mga napiling frame lang
+Capas unidas en {0} fotograma(s)	Pinagsama ang mga layer sa {0} frame
+No hay otras capas visibles que juntar	Walang ibang nakikitang layer na pagsasamahin
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	Tandaan: may opacity o blend ang target na layer at maaaring magmukhang iba
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	Move mode: i-drag ang seleksyon. I-click ito: mag-scale at umikot
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	Kahon: i-scale (Shift = proporsyonal) · Right-drag: umikot · I-click ang seleksyon: lumabas
+Desarrollado con la ayuda de Claude (Anthropic)	Binuo sa tulong ni Claude (Anthropic)

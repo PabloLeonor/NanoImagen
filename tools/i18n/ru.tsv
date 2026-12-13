@@ -1,0 +1,345 @@
+Pincel	Кисть
+Goma de borrar	Ластик
+Cubo de pintura	Заливка
+Spray	Спрей
+Cuentagotas	Пипетка
+Línea	Линия
+Cuadrado	Прямоугольник
+Círculo / óvalo	Круг / овал
+Triángulo	Треугольник
+Selección cuadrada	Прямоуг. выделение
+Selección libre	Свободное выделение
+Varita mágica	Волшебная палочка
+Mover selección	Переместить выделение
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	Лупа (клик: приблизить, ПКМ: отдалить, тяните: зум области)
+Herramienta de plugin	Инструмент плагина
+Tiene que quedar al menos una capa	Должен остаться хотя бы один слой
+No hay capa debajo	Ниже нет слоя
+No hay nada seleccionado	Ничего не выделено
+El portapapeles está vacío	Буфер обмена пуст
+La capa está oculta	Слой скрыт
+No hay nada que transformar	Нечего преобразовывать
+No hay píxeles de ese color	Нет пикселей этого цвета
+Nada que deshacer	Нечего отменять
+Nada que rehacer	Нечего повторять
+La capa está oculta: actívala para dibujar	Слой скрыт: включите его для рисования
+Tiene que quedar al menos un fotograma	Должен остаться хотя бы один кадр
+Añade más fotogramas para animar	Добавьте кадры для анимации
+Lienzo: {0} x {1} px	Холст: {0} x {1} px
+Copiado ({0} píxeles)	Скопировано ({0} пикс.)
+Reemplazados {0} píxeles	Заменено пикселей: {0}
+Rampa de {0} colores desde el hueco {1}	Градиент из {0} цветов с ячейки {1}
+Dibujo indexado: desindexa para crear una rampa	Индексированный рисунок: снимите индексацию для градиента
+La paleta está fijada: desfíjala para crear una rampa	Палитра закреплена: открепите её для градиента
+Dibujo indexado: desindexa para cargar otra paleta	Индексированный рисунок: снимите индексацию, чтобы загрузить палитру
+La paleta está fijada: desfíjala para cargar otra	Палитра закреплена: открепите её, чтобы загрузить другую
+Paleta fijada: el color solo se usa como principal	Палитра закреплена: цвет только как основной
+Normal	Обычный
+Multiplicar	Умножение
+Pantalla	Экран
+Aclarar	Осветление
+Oscurecer	Затемнение
+sin guardar	не сохранено
+pos {0}	поз. {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} блоков)
+zoom {0}x	зум {0}x
+capa: {0}	слой: {0}
+Paleta	Палитра
+Indexada {0}	Индекс. {0}
+Desindexar (vuelve a colores libres)	Снять индексацию (свободные цвета)
+Indexar: reducir el dibujo a N colores	Индексировать: сократить до N цветов
+Paleta fijada (clic para desbloquear)	Палитра закреплена (клик: открепить)
+Fijar paleta (impide cambiarla)	Закрепить палитру (запрет изменений)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	Ячейка {0}  |  клик: цвет 1  |  ПКМ: цвет 2  |  двойной клик: правка
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	Клик: цвет 1  |  ПКМ: цвет 2  |  двойной клик: правка
+Página anterior de la paleta	Пред. страница палитры
+Página siguiente de la paleta	След. страница палитры
+Editar color (con transparencia)	Изменить цвет (с прозрачностью)
+Intercambiar color 1 y 2	Поменять цвета 1 и 2
+Guardar paleta	Сохранить палитру
+Cargar paleta	Загрузить палитру
+Capas (fotograma {0})	Слои (кадр {0})
+Capa {0}	Слой {0}
+ copia	 копия
+Mostrar / ocultar capa	Показать / скрыть слой
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	Клик: выбор слоя  |  двойной клик: свойства (имя, непрозр., режим)
+Nueva capa	Новый слой
+Duplicar capa	Дублировать слой
+Borrar capa	Удалить слой
+Subir capa	Слой выше
+Bajar capa	Слой ниже
+Unir con la capa de abajo	Слить с нижним слоем
+Propiedades de la capa: nombre, opacidad, mezcla	Свойства слоя: имя, непрозрачность, режим
+Imagen de referencia para calcar	Образец для обводки
+Nuevo dibujo (Ctrl+N)	Новый рисунок (Ctrl+N)
+Abrir (Ctrl+O)	Открыть (Ctrl+O)
+Guardar (Ctrl+S)	Сохранить (Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	Сохранить как… (Ctrl+Shift+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	Экспорт: картинка, спрайт-лист или код (Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	Импорт спрайт-листа (нарезка на кадры)
+Deshacer (Ctrl+Z)	Отменить (Ctrl+Z)
+Rehacer (Ctrl+Y)	Повторить (Ctrl+Y)
+Alejar (-)	Отдалить (-)
+Acercar (+)	Приблизить (+)
+Ajustar el dibujo a la ventana	Вписать рисунок в окно
+Rejilla de píxeles	Сетка пикселей
+Rejilla de bloques de 16x16	Сетка блоков 16x16
+apagado	выкл.
+1 fotograma antes y después	1 кадр до и после
+2 fotogramas antes y después	2 кадра до и после
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	Калька (призрак. кадры): {0} - клик: сменить
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	Режим плитки: рисунок повторяется, рисование переходит через край
+Tema de colores (claro, oscuro o personalizado)	Цветовая тема (светлая, тёмная или своя)
+Plugins (Lua): ver los cargados y recargarlos	Плагины (Lua): список и перезагрузка
+Idioma	Язык / Language
+Grosor: {0}	Толщина: {0}
+Menos grosor ([)	Тоньше ([)
+Más grosor (])	Толще (])
+Formas	Фигуры
+Solo contorno	Только контур
+Solo relleno	Только заливка
+Contorno y relleno	Контур и заливка
+Tolerancia varita: {0}	Допуск палочки: {0}
+Menos tolerancia	Меньше допуск
+Más tolerancia	Больше допуск
+Simetría y tramado	Симметрия и растр
+Simetría horizontal (espejo izquierda-derecha)	Горизонтальная симметрия (зеркало лево-право)
+Simetría vertical (espejo arriba-abajo)	Вертикальная симметрия (зеркало верх-низ)
+Tramado: {0} (clic para cambiar)	Растр: {0} (клик: сменить)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	Преобразовать (выделение или слой)
+Voltear horizontalmente	Отразить по горизонтали
+Voltear verticalmente	Отразить по вертикали
+Girar 90° a la derecha	Повернуть на 90° вправо
+Girar 90° a la izquierda	Повернуть на 90° влево
+Escalar x2	Увеличить x2
+Escalar a la mitad	Уменьшить вдвое
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	Заменить цвет 1 на цвет 2 (с допуском палочки)
+Crear una rampa de color 1 a color 2 en la paleta	Создать градиент от цвета 1 к цвету 2 в палитре
+Vista previa: {0}	Просмотр: {0}
+Vista previa	Просмотр
+ (herramienta de plugin)	 (инструмент плагина)
+ (plugin)	 (плагин)
+Fondo	Фон
+Paneles	Панели
+Botones	Кнопки
+Botón con el ratón encima	Кнопка под курсором
+Botón activo	Активная кнопка
+Texto del botón activo	Текст активной кнопки
+Bordes	Границы
+Texto	Текст
+Texto atenuado	Блёклый текст
+Fondo del lienzo	Фон холста
+Rejilla de bloques	Сетка блоков
+Avisos	Уведомления
+Cajas de texto	Поля ввода
+Barra de estado	Строка состояния
+Fotogramas ({0})  -  cada uno con sus capas	Кадры ({0})  -  у каждого свои слои
+Nuevo fotograma	Новый кадр
+Duplicar fotograma	Дублировать кадр
+Borrar fotograma	Удалить кадр
+Mover fotograma a la izquierda	Кадр влево
+Mover fotograma a la derecha	Кадр вправо
+Parar animación (Espacio)	Стоп (Пробел)
+Animar (Espacio)	Анимация (Пробел)
+Menos retardo del fotograma	Меньше задержка кадра
+Más retardo del fotograma	Больше задержка кадра
+Nueva etiqueta de animación (rango de fotogramas)	Новая метка анимации (диапазон кадров)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	Клик: показать только эту анимацию  |  ПКМ: правка или удаление
+Plugins (Lua)	Плагины (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	Файлы .lua в этих папках (грузятся при запуске или по кнопке Перезагрузить):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	Плагинов пока нет. Скопируйте файл .lua в одну из папок и нажмите Перезагрузить.
+↻ Recargar	↻ Перезагрузить
+Volver a leer las carpetas de plugins	Перечитать папки плагинов
+✓ Cerrar	✓ Закрыть
+{0} bloques	{0} блоков
+Nueva etiqueta de animación	Новая метка анимации
+Etiqueta de animación	Метка анимации
+Nombre (por ejemplo: andar, saltar)	Имя (например: ходьба, прыжок)
+Desde el fotograma	С кадра
+Hasta el fotograma	По кадр
+etiqueta	метка
+🗑 Borrar	🗑 Удалить
+✓ Aceptar	✓ ОК
+✗ Cancelar	✗ Отмена
+PNG indexado (paleta)	Индекс. PNG (палитра)
+GIF animado	Анимир. GIF
+Hoja de sprites + JSON	Спрайт-лист + JSON
+Exportar	Экспорт
+Imagen	Картинка
+Código	Код
+Indexado (paleta + índices)	Индекс. (палитра + индексы)
+Indexado: solo para código	Индекс.: только для кода
+Dibujo indexado: se guarda	Индекс. рисунок: сохранится
+con su paleta ({0} colores).	с палитрой ({0} цветов).
+Colores tal cual (máx. 256)	Цвета как есть (макс. 256)
+Reducir a	Сократить до
+Reducir a {0} colores	Сократить до {0} цветов
+Columnas	Столбцы
+Separación	Отступ
+Hay {0} fotogramas:	Кадров: {0}:
+PNG/JPG: un archivo por	PNG/JPG: по файлу на
+fotograma, "nombre (fotograma x)".	кадр, "имя (кадр x)".
+GIF: una sola animación.	GIF: одна анимация.
+✓ Exportar	✓ Экспорт
+Texto (string)	Текст (строка)
+C (struct)	C (структура)
+C++ (objeto)	C++ (объект)
+Python (objeto)	Python (объект)
+Java (objeto)	Java (объект)
+Kotlin (objeto)	Kotlin (объект)
+JavaScript (objeto)	JavaScript (объект)
+Imagen de referencia	Образец
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	Полупрозрачная картинка под рисунком для обводки. В файл не сохраняется.
+📂 Cargar imagen...	📂 Загрузить картинку...
+Elegir la imagen	Выбрать картинку
+🗑 Quitar	🗑 Убрать
+Quitar la referencia	Убрать образец
+Mostrar	Показать
+Opacidad: {0} %	Непрозрачность: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (по размеру холста)
+Todavía no hay ninguna imagen cargada.	Картинка пока не загружена.
+Elegir color	Выбор цвета
+Antes	Было
+Ahora	Стало
+Hex	Hex
+Tema de la interfaz	Тема интерфейса
+Plantilla	Шаблон
+◐ Oscuro	◐ Тёмная
+◐ Claro	◐ Светлая
+(personalizado)	(своя)
+Pulsa un cuadro para cambiar ese color:	Нажмите на квадрат, чтобы сменить цвет:
+Propiedades de la capa	Свойства слоя
+Nombre	Имя
+Modo de mezcla	Режим наложения
+Importar hoja de sprites	Импорт спрайт-листа
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	Размер картинки {0} x {1} px. Режется на равные ячейки.
+Ancho de celda	Ширина ячейки
+Alto de celda	Высота ячейки
+Saltar las celdas totalmente vacías	Пропускать пустые ячейки
+Saldrán {0} x {1} celdas (cada una un fotograma).	Получится {0} x {1} ячеек (каждая - кадр).
+Ese tamaño de celda no cabe en la imagen.	Такая ячейка не влезает в картинку.
+✓ Importar	✓ Импорт
+{0} fotogramas importados	Импортировано кадров: {0}
+Nano imagen - nuevo dibujo	Nano imagen - новый рисунок
+Nuevo dibujo	Новый рисунок
+Cada bloque mide 16 x 16 píxeles.	Каждый блок 16 x 16 пикселей.
+Plantillas	Шаблоны
+{0} x {1} bloques	{0} x {1} блоков
+Ancho (bloques)	Ширина (блоки)
+Alto (bloques)	Высота (блоки)
+Color de fondo del lienzo	Цвет фона холста
+Transparente (alfa)	Прозрачный (альфа)
+Color:	Цвет:
+(clic en el cuadro para elegirlo)	(клик по квадрату для выбора)
+✓ Crear	✓ Создать
+Rampa de color	Цветовой градиент
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	От цвета 1 к цвету 2, начиная с ячейки {0} палитры.
+Pasos	Шаги
+Mezcla RGB	Смешение RGB
+Por tono	По тону
+Solo caben {0} colores desde ese hueco.	С этой ячейки влезет только {0} цветов.
+✓ Aplicar	✓ Применить
+Idioma / Language	Язык / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	Изменение применяется сразу; системные сообщения и диалоги файлов сменятся после перезапуска.
+Hay cambios sin guardar. ¿Guardarlos?	Есть несохранённые изменения. Сохранить?
+Desindexar	Снять индекс.
+Editar con su paleta	Править с палитрой
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	Эта картинка с индексированными цветами ({0} цв.).\nСнять индексацию?\n\nСнять: можно любые цвета.\nПравка с палитрой: только эта палитра.
+¿A cuántos colores quieres indexar el dibujo?	До скольких цветов индексировать рисунок?
+Indexar	Индексировать
+"{0}" ya existe. ¿Sobrescribir?	"{0}" уже есть. Перезаписать?
+Desindexado: ya puedes usar cualquier color	Индексация снята: любые цвета доступны
+Indexado a {0} colores	Индексировано до {0} цветов
+Paleta guardada: {0}	Палитра сохранена: {0}
+No se pudo guardar la paleta	Не удалось сохранить палитру
+Paleta cargada: {0}	Палитра загружена: {0}
+No se pudo cargar la paleta	Не удалось загрузить палитру
+Referencia: {0}	Образец: {0}
+No se pudo abrir la imagen de referencia	Не удалось открыть образец
+No se pudo abrir el archivo	Не удалось открыть файл
+No se pudo cortar la hoja	Не удалось нарезать лист
+No se pudo abrir la imagen	Не удалось открыть картинку
+Esta imagen mide {0} x {1} píxeles.	Размер картинки {0} x {1} пикселей.
+Tiene más de {0} y menos de {1} píxeles de ancho.	Ширина больше {0} и меньше {1} пикселей.
+Tiene más de {0} y menos de {1} píxeles de alto.	Высота больше {0} и меньше {1} пикселей.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	Не влияет на сохранение и файл, но стоит учесть.
+Guardado: {0}	Сохранено: {0}
+No se pudo guardar	Не удалось сохранить
+No se pudo exportar	Не удалось экспортировать
+Exportado: {0}	Экспортировано: {0}
+Exportado: {0} y {1}	Экспортировано: {0} и {1}
+Exportadas {0} imágenes	Экспортировано картинок: {0}
+Dibujo de Nano imagen (*.nano)	Рисунок Nano imagen (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	Картинки и рисунки (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Палитра Nano imagen (*.npal)
+La capa está oculta: actívala para usar "{0}"	Слой скрыт: включите его, чтобы использовать "{0}"
+el archivo es demasiado grande	файл слишком большой
+el archivo no declara ningún plugin { ... }	файл не объявляет ни одного плагина { ... }
+plugin { ... } espera una tabla	plugin { ... } ожидает таблицу
+a un plugin le falta name = "..."	у плагина нет name = "..."
+{0}: place = "{1}" no existe (usa: {2})	{0}: place = "{1}" не существует (есть: {2})
+{0}: type debe ser "tool" o "action"	{0}: type должен быть "tool" или "action"
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: инструменту нужен press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0}: действию нужен run = function() ... end
+{0} tiene que ser una función	{0} должен быть функцией
+No es un archivo de Nano imagen	Не файл Nano imagen
+Archivo de una versión más nueva ({0})	Файл более новой версии ({0})
+Tamaño no válido	Недопустимый размер
+Paleta indexada no válida	Недопустимая индексная палитра
+La hoja saldría demasiado grande ({0} x {1})	Лист получится слишком большим ({0} x {1})
+No se pudo escribir PNG	Не удалось записать PNG
+No se pudo escribir PNG indexado	Не удалось записать индекс. PNG
+El tamaño de celda no cabe en la imagen	Ячейка не влезает в картинку
+No es una paleta de Nano imagen	Не палитра Nano imagen
+Color no válido en la paleta: {0}	Недопустимый цвет в палитре: {0}
+Formato de imagen no reconocido	Неизвестный формат картинки
+La imagen no está indexada	Картинка не индексирована
+Hay más de 256 colores distintos: elige cuántos colores quieres	Больше 256 разных цветов: выберите число цветов
+Hay más de 256 colores distintos: desmarca "Indexado"	Больше 256 разных цветов: снимите «Индекс.»
+Transformar	Преобразовать
+Pinta recorriendo los colores de la paleta	Рисует, перебирая цвета палитры
+Contorno de 1 px con el color 1 alrededor del dibujo	Контур 1 px цветом 1 вокруг рисунка
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4 оттенка зелёного (классическая палитра портативной консоли) в первых ячейках палитры
+Invierte los colores de la capa o de la selección	Инвертирует цвета слоя или выделения
+Voltea horizontalmente la capa actual de todos los fotogramas	Отражает по горизонтали текущий слой во всех кадрах
+Sombra semitransparente abajo a la derecha	Полупрозрачная тень справа внизу
+Acerca de	О программе
+Editor de imágenes y sprites gratuito	Бесплатный редактор изображений и спрайтов
+Con la tecnología de:	Используются:
+Licencias completas en THIRD-PARTY-NOTICES.txt	Полные лицензии в THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	Связать ячейку с ячейкой предыдущего кадра (то же изображение длится дольше)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	Продлить ячейку на следующий кадр (создаст его при необходимости)
+Separar la celda: copia propia de la imagen	Отделить ячейку: собственная копия изображения
+Interpolar movimiento entre fotogramas	Интерполяция движения между кадрами
+Fotograma {0}: {1} ms	Кадр {0}: {1} мс
+Celda mantenida: es la misma imagen que la del fotograma anterior	Удерживаемая ячейка: то же изображение, что в предыдущем кадре
+Clic: elegir esta celda	Клик: выбрать эту ячейку
+No hay fotograma anterior	Предыдущего кадра нет
+Ya está enlazada con la anterior	Уже связана с предыдущей
+Celda enlazada: comparte imagen con la anterior	Ячейка связана: делит изображение с предыдущей
+Ya dura el fotograma siguiente	Она уже продлена на следующий кадр
+La celda ya es independiente	Ячейка уже независима
+Celda separada: ahora tiene su propia imagen	Ячейка отделена: теперь у неё своё изображение
+La celda de partida está vacía	Начальная ячейка пуста
+No cabe: el movimiento se sale del límite de tamaño	Не помещается: движение выходит за предел размера
+Interpolados {0} fotogramas	Интерполировано кадров: {0}
+Interpolar movimiento	Интерполяция движения
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	Изображение текущего слоя постепенно смещается до конечного кадра.
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	Если в том кадре изображение уже в другом месте, движение определится само.
+Desde el fotograma (el actual)	С кадра (текущего)
+Mover en X (píxeles)	Сдвиг по X (пиксели)
+Mover en Y (píxeles)	Сдвиг по Y (пиксели)
+Poner también la imagen movida en el fotograma final	Также поместить смещённое изображение в конечный кадр
+Pon cuánto se mueve (X o Y distinto de 0)	Укажите, насколько смещать (X или Y не равны 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Shift+клик: диапазон  |  Ctrl+клик: добавить или убрать
+Unir con la capa de abajo solo en los fotogramas elegidos	Объединить со слоем ниже только в выбранных кадрах
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	Свести: собрать все видимые слои в текущий слой, только в выбранных кадрах
+Capas unidas en {0} fotograma(s)	Слои объединены в кадрах: {0}
+No hay otras capas visibles que juntar	Других видимых слоёв для объединения нет
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	Внимание: у целевого слоя есть прозрачность или режим смешивания, вид может отличаться
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	Режим перемещения: тяните выделение. Клик по нему: масштаб и поворот
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	Квадратики: масштаб (Shift = пропорц.) · ПКМ: поворот · Клик по выделению: выход
+Desarrollado con la ayuda de Claude (Anthropic)	Разработано с помощью Claude (Anthropic)

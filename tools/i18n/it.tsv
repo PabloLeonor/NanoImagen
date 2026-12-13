@@ -1,0 +1,345 @@
+Pincel	Pennello
+Goma de borrar	Gomma
+Cubo de pintura	Secchiello
+Spray	Spray
+Cuentagotas	Contagocce
+Línea	Linea
+Cuadrado	Rettangolo
+Círculo / óvalo	Cerchio / ovale
+Triángulo	Triangolo
+Selección cuadrada	Selezione rettangolare
+Selección libre	Selezione libera
+Varita mágica	Bacchetta magica
+Mover selección	Sposta selezione
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	Lente (clic: ingrandisci, clic dx: riduci, trascina: zoom sull'area)
+Herramienta de plugin	Strumento plugin
+Tiene que quedar al menos una capa	Deve rimanere almeno un livello
+No hay capa debajo	Nessun livello sotto
+No hay nada seleccionado	Nessuna selezione
+El portapapeles está vacío	Gli appunti sono vuoti
+La capa está oculta	Il livello è nascosto
+No hay nada que transformar	Niente da trasformare
+No hay píxeles de ese color	Nessun pixel di quel colore
+Nada que deshacer	Niente da annullare
+Nada que rehacer	Niente da ripetere
+La capa está oculta: actívala para dibujar	Il livello è nascosto: attivalo per disegnare
+Tiene que quedar al menos un fotograma	Deve rimanere almeno un fotogramma
+Añade más fotogramas para animar	Aggiungi fotogrammi per animare
+Lienzo: {0} x {1} px	Tela: {0} x {1} px
+Copiado ({0} píxeles)	Copiati ({0} pixel)
+Reemplazados {0} píxeles	{0} pixel sostituiti
+Rampa de {0} colores desde el hueco {1}	Rampa di {0} colori dallo slot {1}
+Dibujo indexado: desindexa para crear una rampa	Disegno indicizzato: deindicizza per creare una rampa
+La paleta está fijada: desfíjala para crear una rampa	La tavolozza è bloccata: sbloccala per creare una rampa
+Dibujo indexado: desindexa para cargar otra paleta	Disegno indicizzato: deindicizza per caricare un'altra tavolozza
+La paleta está fijada: desfíjala para cargar otra	La tavolozza è bloccata: sbloccala per caricarne un'altra
+Paleta fijada: el color solo se usa como principal	Tavolozza bloccata: il colore vale solo come principale
+Normal	Normale
+Multiplicar	Moltiplica
+Pantalla	Scherma
+Aclarar	Schiarisci
+Oscurecer	Scurisci
+sin guardar	non salvato
+pos {0}	pos {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} blocchi)
+zoom {0}x	zoom {0}x
+capa: {0}	livello: {0}
+Paleta	Tavolozza
+Indexada {0}	Indicizzata {0}
+Desindexar (vuelve a colores libres)	Deindicizza (torna ai colori liberi)
+Indexar: reducir el dibujo a N colores	Indicizza: riduci il disegno a N colori
+Paleta fijada (clic para desbloquear)	Tavolozza bloccata (clic per sbloccare)
+Fijar paleta (impide cambiarla)	Blocca tavolozza (impedisce modifiche)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	Slot {0}  |  clic: colore 1  |  clic dx: colore 2  |  doppio clic: modifica lo slot
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	Clic: colore 1  |  clic dx: colore 2  |  doppio clic: modifica
+Página anterior de la paleta	Pagina precedente della tavolozza
+Página siguiente de la paleta	Pagina successiva della tavolozza
+Editar color (con transparencia)	Modifica colore (con trasparenza)
+Intercambiar color 1 y 2	Scambia colore 1 e 2
+Guardar paleta	Salva tavolozza
+Cargar paleta	Carica tavolozza
+Capas (fotograma {0})	Livelli (fotogramma {0})
+Capa {0}	Livello {0}
+ copia	 copia
+Mostrar / ocultar capa	Mostra / nascondi livello
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	Clic: scegli livello  |  doppio clic: proprietà (nome, opacità, fusione)
+Nueva capa	Nuovo livello
+Duplicar capa	Duplica livello
+Borrar capa	Elimina livello
+Subir capa	Sposta livello su
+Bajar capa	Sposta livello giù
+Unir con la capa de abajo	Unisci con il livello sotto
+Propiedades de la capa: nombre, opacidad, mezcla	Proprietà del livello: nome, opacità, fusione
+Imagen de referencia para calcar	Immagine di riferimento da ricalcare
+Nuevo dibujo (Ctrl+N)	Nuovo disegno (Ctrl+N)
+Abrir (Ctrl+O)	Apri (Ctrl+O)
+Guardar (Ctrl+S)	Salva (Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	Salva come… (Ctrl+Maiusc+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	Esporta immagine, sprite sheet o codice (Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	Importa sprite sheet (taglia un'immagine in fotogrammi)
+Deshacer (Ctrl+Z)	Annulla (Ctrl+Z)
+Rehacer (Ctrl+Y)	Ripeti (Ctrl+Y)
+Alejar (-)	Riduci (-)
+Acercar (+)	Ingrandisci (+)
+Ajustar el dibujo a la ventana	Adatta il disegno alla finestra
+Rejilla de píxeles	Griglia di pixel
+Rejilla de bloques de 16x16	Griglia di blocchi 16x16
+apagado	spento
+1 fotograma antes y después	1 fotogramma prima e dopo
+2 fotogramas antes y después	2 fotogrammi prima e dopo
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	Onion skin (fotogrammi fantasma): {0} - clic per cambiare
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	Modalità tile: vedi il disegno ripetuto e disegna oltre il bordo opposto
+Tema de colores (claro, oscuro o personalizado)	Tema colori (chiaro, scuro o personalizzato)
+Plugins (Lua): ver los cargados y recargarlos	Plugin (Lua): vedi quelli caricati e ricaricali
+Idioma	Lingua / Language
+Grosor: {0}	Spessore: {0}
+Menos grosor ([)	Meno spessore ([)
+Más grosor (])	Più spessore (])
+Formas	Forme
+Solo contorno	Solo contorno
+Solo relleno	Solo riempimento
+Contorno y relleno	Contorno e riempimento
+Tolerancia varita: {0}	Tolleranza bacchetta: {0}
+Menos tolerancia	Meno tolleranza
+Más tolerancia	Più tolleranza
+Simetría y tramado	Simmetria e dithering
+Simetría horizontal (espejo izquierda-derecha)	Simmetria orizzontale (specchio sinistra-destra)
+Simetría vertical (espejo arriba-abajo)	Simmetria verticale (specchio su-giù)
+Tramado: {0} (clic para cambiar)	Dithering: {0} (clic per cambiare)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	Trasforma (selezione o livello)
+Voltear horizontalmente	Rifletti orizzontalmente
+Voltear verticalmente	Rifletti verticalmente
+Girar 90° a la derecha	Ruota di 90° a destra
+Girar 90° a la izquierda	Ruota di 90° a sinistra
+Escalar x2	Scala x2
+Escalar a la mitad	Scala a metà
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	Sostituisci colore 1 con colore 2 (con la tolleranza della bacchetta)
+Crear una rampa de color 1 a color 2 en la paleta	Crea una rampa dal colore 1 al colore 2 nella tavolozza
+Vista previa: {0}	Anteprima: {0}
+Vista previa	Anteprima
+ (herramienta de plugin)	 (strumento plugin)
+ (plugin)	 (plugin)
+Fondo	Sfondo
+Paneles	Pannelli
+Botones	Pulsanti
+Botón con el ratón encima	Pulsante sotto il mouse
+Botón activo	Pulsante attivo
+Texto del botón activo	Testo del pulsante attivo
+Bordes	Bordi
+Texto	Testo
+Texto atenuado	Testo attenuato
+Fondo del lienzo	Sfondo della tela
+Rejilla de bloques	Griglia di blocchi
+Avisos	Avvisi
+Cajas de texto	Caselle di testo
+Barra de estado	Barra di stato
+Fotogramas ({0})  -  cada uno con sus capas	Fotogrammi ({0})  -  ognuno con i suoi livelli
+Nuevo fotograma	Nuovo fotogramma
+Duplicar fotograma	Duplica fotogramma
+Borrar fotograma	Elimina fotogramma
+Mover fotograma a la izquierda	Sposta fotogramma a sinistra
+Mover fotograma a la derecha	Sposta fotogramma a destra
+Parar animación (Espacio)	Ferma animazione (Spazio)
+Animar (Espacio)	Anima (Spazio)
+Menos retardo del fotograma	Meno ritardo del fotogramma
+Más retardo del fotograma	Più ritardo del fotogramma
+Nueva etiqueta de animación (rango de fotogramas)	Nuovo tag di animazione (intervallo di fotogrammi)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	Clic: vedi solo questa animazione e vai a essa  |  clic dx: modifica o elimina
+Plugins (Lua)	Plugin (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	File .lua in queste cartelle (si caricano all'avvio o con Ricarica):
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	Non c'è ancora nessun plugin. Copia un file .lua in una di queste cartelle e premi Ricarica.
+↻ Recargar	↻ Ricarica
+Volver a leer las carpetas de plugins	Rileggi le cartelle dei plugin
+✓ Cerrar	✓ Chiudi
+{0} bloques	{0} blocchi
+Nueva etiqueta de animación	Nuovo tag di animazione
+Etiqueta de animación	Tag di animazione
+Nombre (por ejemplo: andar, saltar)	Nome (ad esempio: camminare, saltare)
+Desde el fotograma	Dal fotogramma
+Hasta el fotograma	Al fotogramma
+etiqueta	tag
+🗑 Borrar	🗑 Elimina
+✓ Aceptar	✓ OK
+✗ Cancelar	✗ Annulla
+PNG indexado (paleta)	PNG indicizzato (tavolozza)
+GIF animado	GIF animata
+Hoja de sprites + JSON	Sprite sheet + JSON
+Exportar	Esporta
+Imagen	Immagine
+Código	Codice
+Indexado (paleta + índices)	Indicizzato (tavolozza + indici)
+Indexado: solo para código	Indicizzato: solo per codice
+Dibujo indexado: se guarda	Disegno indicizzato: viene salvato
+con su paleta ({0} colores).	con la sua tavolozza ({0} colori).
+Colores tal cual (máx. 256)	Colori originali (max 256)
+Reducir a	Riduci a
+Reducir a {0} colores	Riduci a {0} colori
+Columnas	Colonne
+Separación	Spaziatura
+Hay {0} fotogramas:	Ci sono {0} fotogrammi:
+PNG/JPG: un archivo por	PNG/JPG: un file per
+fotograma, "nombre (fotograma x)".	fotogramma, "nome (fotogramma x)".
+GIF: una sola animación.	GIF: una sola animazione.
+✓ Exportar	✓ Esporta
+Texto (string)	Testo (string)
+C (struct)	C (struct)
+C++ (objeto)	C++ (oggetto)
+Python (objeto)	Python (oggetto)
+Java (objeto)	Java (oggetto)
+Kotlin (objeto)	Kotlin (oggetto)
+JavaScript (objeto)	JavaScript (oggetto)
+Imagen de referencia	Immagine di riferimento
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	Un'immagine semitrasparente sotto il disegno da ricalcare. Non viene salvata nel file.
+📂 Cargar imagen...	📂 Carica immagine...
+Elegir la imagen	Scegli l'immagine
+🗑 Quitar	🗑 Rimuovi
+Quitar la referencia	Rimuovi il riferimento
+Mostrar	Mostra
+Opacidad: {0} %	Opacità: {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (adattata alla tela)
+Todavía no hay ninguna imagen cargada.	Non è ancora stata caricata nessuna immagine.
+Elegir color	Scegli colore
+Antes	Prima
+Ahora	Ora
+Hex	Hex
+Tema de la interfaz	Tema dell'interfaccia
+Plantilla	Modello
+◐ Oscuro	◐ Scuro
+◐ Claro	◐ Chiaro
+(personalizado)	(personalizzato)
+Pulsa un cuadro para cambiar ese color:	Premi un riquadro per cambiare quel colore:
+Propiedades de la capa	Proprietà del livello
+Nombre	Nome
+Modo de mezcla	Modo di fusione
+Importar hoja de sprites	Importa sprite sheet
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	L'immagine misura {0} x {1} px. Viene tagliata in celle uguali.
+Ancho de celda	Larghezza cella
+Alto de celda	Altezza cella
+Saltar las celdas totalmente vacías	Salta le celle completamente vuote
+Saldrán {0} x {1} celdas (cada una un fotograma).	Risulteranno {0} x {1} celle (ognuna un fotogramma).
+Ese tamaño de celda no cabe en la imagen.	Questa dimensione di cella non entra nell'immagine.
+✓ Importar	✓ Importa
+{0} fotogramas importados	{0} fotogrammi importati
+Nano imagen - nuevo dibujo	Nano imagen - nuovo disegno
+Nuevo dibujo	Nuovo disegno
+Cada bloque mide 16 x 16 píxeles.	Ogni blocco misura 16 x 16 pixel.
+Plantillas	Modelli
+{0} x {1} bloques	{0} x {1} blocchi
+Ancho (bloques)	Larghezza (blocchi)
+Alto (bloques)	Altezza (blocchi)
+Color de fondo del lienzo	Colore di sfondo della tela
+Transparente (alfa)	Trasparente (alfa)
+Color:	Colore:
+(clic en el cuadro para elegirlo)	(clic sul riquadro per sceglierlo)
+✓ Crear	✓ Crea
+Rampa de color	Rampa di colore
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	Dal colore 1 al colore 2, a partire dallo slot {0} della tavolozza.
+Pasos	Passi
+Mezcla RGB	Mix RGB
+Por tono	Per tonalità
+Solo caben {0} colores desde ese hueco.	Da quello slot entrano solo {0} colori.
+✓ Aplicar	✓ Applica
+Idioma / Language	Lingua / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	La modifica si applica subito; gli avvisi di sistema e i selettori di file cambiano al riavvio.
+Hay cambios sin guardar. ¿Guardarlos?	Ci sono modifiche non salvate. Salvarle?
+Desindexar	Deindicizza
+Editar con su paleta	Modifica con la sua tavolozza
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	Questa immagine ha i colori indicizzati ({0} colori).\nVuoi deindicizzarli?\n\nDeindicizza: potrai usare qualsiasi colore.\nModifica con la sua tavolozza: potrai usare solo quella tavolozza.
+¿A cuántos colores quieres indexar el dibujo?	A quanti colori vuoi indicizzare il disegno?
+Indexar	Indicizza
+"{0}" ya existe. ¿Sobrescribir?	"{0}" esiste già. Sovrascrivere?
+Desindexado: ya puedes usar cualquier color	Deindicizzato: ora puoi usare qualsiasi colore
+Indexado a {0} colores	Indicizzato a {0} colori
+Paleta guardada: {0}	Tavolozza salvata: {0}
+No se pudo guardar la paleta	Impossibile salvare la tavolozza
+Paleta cargada: {0}	Tavolozza caricata: {0}
+No se pudo cargar la paleta	Impossibile caricare la tavolozza
+Referencia: {0}	Riferimento: {0}
+No se pudo abrir la imagen de referencia	Impossibile aprire l'immagine di riferimento
+No se pudo abrir el archivo	Impossibile aprire il file
+No se pudo cortar la hoja	Impossibile tagliare lo sprite sheet
+No se pudo abrir la imagen	Impossibile aprire l'immagine
+Esta imagen mide {0} x {1} píxeles.	Questa immagine misura {0} x {1} pixel.
+Tiene más de {0} y menos de {1} píxeles de ancho.	Ha più di {0} e meno di {1} pixel di larghezza.
+Tiene más de {0} y menos de {1} píxeles de alto.	Ha più di {0} e meno di {1} pixel di altezza.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	Non influirà sul salvataggio né sul file, ma conviene tenerlo presente.
+Guardado: {0}	Salvato: {0}
+No se pudo guardar	Impossibile salvare
+No se pudo exportar	Impossibile esportare
+Exportado: {0}	Esportato: {0}
+Exportado: {0} y {1}	Esportato: {0} e {1}
+Exportadas {0} imágenes	{0} immagini esportate
+Dibujo de Nano imagen (*.nano)	Disegno di Nano imagen (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	Immagini e disegni (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Tavolozza di Nano imagen (*.npal)
+La capa está oculta: actívala para usar "{0}"	Il livello è nascosto: attivalo per usare "{0}"
+el archivo es demasiado grande	il file è troppo grande
+el archivo no declara ningún plugin { ... }	il file non dichiara nessun plugin { ... }
+plugin { ... } espera una tabla	plugin { ... } richiede una tabella
+a un plugin le falta name = "..."	a un plugin manca name = "..."
+{0}: place = "{1}" no existe (usa: {2})	{0}: place = "{1}" non esiste (usa: {2})
+{0}: type debe ser "tool" o "action"	{0}: type deve essere "tool" o "action"
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0}: uno strumento richiede press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0}: un'azione richiede run = function() ... end
+{0} tiene que ser una función	{0} deve essere una funzione
+No es un archivo de Nano imagen	Non è un file di Nano imagen
+Archivo de una versión más nueva ({0})	File di una versione più recente ({0})
+Tamaño no válido	Dimensione non valida
+Paleta indexada no válida	Tavolozza indicizzata non valida
+La hoja saldría demasiado grande ({0} x {1})	Lo sprite sheet risulterebbe troppo grande ({0} x {1})
+No se pudo escribir PNG	Impossibile scrivere il PNG
+No se pudo escribir PNG indexado	Impossibile scrivere il PNG indicizzato
+El tamaño de celda no cabe en la imagen	La dimensione della cella non entra nell'immagine
+No es una paleta de Nano imagen	Non è una tavolozza di Nano imagen
+Color no válido en la paleta: {0}	Colore non valido nella tavolozza: {0}
+Formato de imagen no reconocido	Formato immagine non riconosciuto
+La imagen no está indexada	L'immagine non è indicizzata
+Hay más de 256 colores distintos: elige cuántos colores quieres	Ci sono più di 256 colori distinti: scegli quanti colori vuoi
+Hay más de 256 colores distintos: desmarca "Indexado"	Ci sono più di 256 colori distinti: deseleziona "Indicizzato"
+Transformar	Trasforma
+Pinta recorriendo los colores de la paleta	Dipinge scorrendo i colori della tavolozza
+Contorno de 1 px con el color 1 alrededor del dibujo	Contorno di 1 px con il colore 1 intorno al disegno
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4 toni di verde (palette classica da console portatile) nei primi slot della tavolozza
+Invierte los colores de la capa o de la selección	Inverte i colori del livello o della selezione
+Voltea horizontalmente la capa actual de todos los fotogramas	Capovolge in orizzontale il livello attuale di tutti i frame
+Sombra semitransparente abajo a la derecha	Ombra semitrasparente in basso a destra
+Acerca de	Informazioni
+Editor de imágenes y sprites gratuito	Editor di immagini e sprite gratuito
+Con la tecnología de:	Realizzato con:
+Licencias completas en THIRD-PARTY-NOTICES.txt	Licenze complete in THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	Collega la cella a quella del fotogramma precedente (la stessa immagine dura di più)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	Estendi la cella al fotogramma successivo (lo crea se serve)
+Separar la celda: copia propia de la imagen	Separa la cella: copia propria dell'immagine
+Interpolar movimiento entre fotogramas	Interpola il movimento tra i fotogrammi
+Fotograma {0}: {1} ms	Fotogramma {0}: {1} ms
+Celda mantenida: es la misma imagen que la del fotograma anterior	Cella mantenuta: è la stessa immagine del fotogramma precedente
+Clic: elegir esta celda	Clic: scegli questa cella
+No hay fotograma anterior	Non c'è un fotogramma precedente
+Ya está enlazada con la anterior	È già collegata alla precedente
+Celda enlazada: comparte imagen con la anterior	Cella collegata: condivide l'immagine con la precedente
+Ya dura el fotograma siguiente	Dura già anche nel fotogramma successivo
+La celda ya es independiente	La cella è già indipendente
+Celda separada: ahora tiene su propia imagen	Cella separata: ora ha la sua immagine
+La celda de partida está vacía	La cella di partenza è vuota
+No cabe: el movimiento se sale del límite de tamaño	Non ci sta: il movimento supera il limite di dimensione
+Interpolados {0} fotogramas	Interpolati {0} fotogrammi
+Interpolar movimiento	Interpola il movimento
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	L'immagine del livello attuale si sposta poco a poco fino al fotogramma finale.
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	Se quel fotogramma ce l'ha già altrove, il movimento si calcola da solo.
+Desde el fotograma (el actual)	Dal fotogramma (quello attuale)
+Mover en X (píxeles)	Sposta in X (pixel)
+Mover en Y (píxeles)	Sposta in Y (pixel)
+Poner también la imagen movida en el fotograma final	Metti anche l'immagine spostata nel fotogramma finale
+Pon cuánto se mueve (X o Y distinto de 0)	Indica di quanto si muove (X o Y diverso da 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Maiusc+clic: intervallo  |  Ctrl+clic: aggiungi o togli
+Unir con la capa de abajo solo en los fotogramas elegidos	Unisci con il livello sotto solo nei fotogrammi scelti
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	Appiattisci: unisci tutti i livelli visibili nel livello attuale, solo nei fotogrammi scelti
+Capas unidas en {0} fotograma(s)	Livelli uniti in {0} fotogramma/i
+No hay otras capas visibles que juntar	Non ci sono altri livelli visibili da unire
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	Attenzione: il livello di destinazione ha opacità o fusione e potrebbe apparire diverso
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	Modalità spostamento: trascina la selezione. Clic su di essa: scala e ruota
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	Quadratini: scala (Maiusc = proporz.) · Tasto destro: ruota · Clic sulla selezione: esci
+Desarrollado con la ayuda de Claude (Anthropic)	Sviluppato con l'aiuto di Claude (Anthropic)

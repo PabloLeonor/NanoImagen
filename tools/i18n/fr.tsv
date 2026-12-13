@@ -1,0 +1,345 @@
+Pincel	Pinceau
+Goma de borrar	Gomme
+Cubo de pintura	Pot de peinture
+Spray	Aérosol
+Cuentagotas	Pipette
+Línea	Ligne
+Cuadrado	Rectangle
+Círculo / óvalo	Cercle / ovale
+Triángulo	Triangle
+Selección cuadrada	Sélection rectangulaire
+Selección libre	Sélection libre
+Varita mágica	Baguette magique
+Mover selección	Déplacer la sélection
+Lupa (clic: acercar, clic der.: alejar, arrastrar: zoom a la zona)	Loupe (clic : zoom +, clic droit : zoom -, glisser : zoomer sur la zone)
+Herramienta de plugin	Outil de plugin
+Tiene que quedar al menos una capa	Il doit rester au moins un calque
+No hay capa debajo	Aucun calque en dessous
+No hay nada seleccionado	Rien n'est sélectionné
+El portapapeles está vacío	Le presse-papiers est vide
+La capa está oculta	Le calque est masqué
+No hay nada que transformar	Rien à transformer
+No hay píxeles de ese color	Aucun pixel de cette couleur
+Nada que deshacer	Rien à annuler
+Nada que rehacer	Rien à rétablir
+La capa está oculta: actívala para dibujar	Calque masqué : activez-le pour dessiner
+Tiene que quedar al menos un fotograma	Il doit rester au moins une image
+Añade más fotogramas para animar	Ajoutez des images pour animer
+Lienzo: {0} x {1} px	Canevas : {0} x {1} px
+Copiado ({0} píxeles)	Copié ({0} pixels)
+Reemplazados {0} píxeles	{0} pixels remplacés
+Rampa de {0} colores desde el hueco {1}	Dégradé de {0} couleurs depuis l'emplacement {1}
+Dibujo indexado: desindexa para crear una rampa	Dessin indexé : désindexez pour créer un dégradé
+La paleta está fijada: desfíjala para crear una rampa	Palette verrouillée : déverrouillez pour créer un dégradé
+Dibujo indexado: desindexa para cargar otra paleta	Dessin indexé : désindexez pour charger une autre palette
+La paleta está fijada: desfíjala para cargar otra	Palette verrouillée : déverrouillez pour en charger une autre
+Paleta fijada: el color solo se usa como principal	Palette verrouillée : la couleur ne sert que de principale
+Normal	Normal
+Multiplicar	Multiplier
+Pantalla	Écran
+Aclarar	Éclaircir
+Oscurecer	Assombrir
+sin guardar	non enregistré
+pos {0}	pos {0}
+{0} x {1} px ({2} x {3} bloques)	{0} x {1} px ({2} x {3} blocs)
+zoom {0}x	zoom {0}x
+capa: {0}	calque : {0}
+Paleta	Palette
+Indexada {0}	Indexée {0}
+Desindexar (vuelve a colores libres)	Désindexer (couleurs libres)
+Indexar: reducir el dibujo a N colores	Indexer : réduire le dessin à N couleurs
+Paleta fijada (clic para desbloquear)	Palette verrouillée (clic pour déverrouiller)
+Fijar paleta (impide cambiarla)	Verrouiller la palette (empêche de la modifier)
+Hueco {0}  |  clic: color 1  |  clic der.: color 2  |  doble clic: editar el hueco	Emplacement {0}  |  clic : couleur 1  |  clic droit : couleur 2  |  double clic : modifier
+Clic: color 1  |  clic der.: color 2  |  doble clic: editar	Clic : couleur 1  |  clic droit : couleur 2  |  double clic : modifier
+Página anterior de la paleta	Page précédente de la palette
+Página siguiente de la paleta	Page suivante de la palette
+Editar color (con transparencia)	Modifier la couleur (avec transparence)
+Intercambiar color 1 y 2	Échanger les couleurs 1 et 2
+Guardar paleta	Enregistrer la palette
+Cargar paleta	Charger une palette
+Capas (fotograma {0})	Calques (image {0})
+Capa {0}	Calque {0}
+ copia	 copie
+Mostrar / ocultar capa	Afficher / masquer le calque
+Clic: elegir capa  |  doble clic: propiedades (nombre, opacidad, mezcla)	Clic : choisir le calque  |  double clic : propriétés (nom, opacité, fusion)
+Nueva capa	Nouveau calque
+Duplicar capa	Dupliquer le calque
+Borrar capa	Supprimer le calque
+Subir capa	Monter le calque
+Bajar capa	Descendre le calque
+Unir con la capa de abajo	Fusionner avec le calque du dessous
+Propiedades de la capa: nombre, opacidad, mezcla	Propriétés du calque : nom, opacité, fusion
+Imagen de referencia para calcar	Image de référence à décalquer
+Nuevo dibujo (Ctrl+N)	Nouveau dessin (Ctrl+N)
+Abrir (Ctrl+O)	Ouvrir (Ctrl+O)
+Guardar (Ctrl+S)	Enregistrer (Ctrl+S)
+Guardar como… (Ctrl+Mayús+S)	Enregistrer sous… (Ctrl+Maj+S)
+Exportar imagen, hoja de sprites o código (Ctrl+E)	Exporter une image, une planche de sprites ou du code (Ctrl+E)
+Importar hoja de sprites (corta una imagen en fotogramas)	Importer une planche de sprites (découpe une image en images)
+Deshacer (Ctrl+Z)	Annuler (Ctrl+Z)
+Rehacer (Ctrl+Y)	Rétablir (Ctrl+Y)
+Alejar (-)	Zoom arrière (-)
+Acercar (+)	Zoom avant (+)
+Ajustar el dibujo a la ventana	Ajuster le dessin à la fenêtre
+Rejilla de píxeles	Grille de pixels
+Rejilla de bloques de 16x16	Grille de blocs de 16x16
+apagado	désactivé
+1 fotograma antes y después	1 image avant et après
+2 fotogramas antes y después	2 images avant et après
+Onion skin (fotogramas fantasma): {0} - clic para cambiar	Onion skin (images fantômes) : {0} - clic pour changer
+Modo mosaico: ve el dibujo repetido y pinta saliendo por el borde opuesto	Mode mosaïque : voir le dessin répété et peindre en repassant par le bord opposé
+Tema de colores (claro, oscuro o personalizado)	Thème de couleurs (clair, sombre ou personnalisé)
+Plugins (Lua): ver los cargados y recargarlos	Plugins (Lua) : voir les chargés et les recharger
+Idioma	Langue / Language
+Grosor: {0}	Épaisseur : {0}
+Menos grosor ([)	Moins épais ([)
+Más grosor (])	Plus épais (])
+Formas	Formes
+Solo contorno	Contour seul
+Solo relleno	Remplissage seul
+Contorno y relleno	Contour et remplissage
+Tolerancia varita: {0}	Tolérance baguette : {0}
+Menos tolerancia	Moins de tolérance
+Más tolerancia	Plus de tolérance
+Simetría y tramado	Symétrie et tramage
+Simetría horizontal (espejo izquierda-derecha)	Symétrie horizontale (miroir gauche-droite)
+Simetría vertical (espejo arriba-abajo)	Symétrie verticale (miroir haut-bas)
+Tramado: {0} (clic para cambiar)	Tramage : {0} (clic pour changer)
+50 %	50 %
+25 %	25 %
+75 %	75 %
+Transformar (selección o capa)	Transformer (sélection ou calque)
+Voltear horizontalmente	Retourner horizontalement
+Voltear verticalmente	Retourner verticalement
+Girar 90° a la derecha	Pivoter de 90° à droite
+Girar 90° a la izquierda	Pivoter de 90° à gauche
+Escalar x2	Agrandir x2
+Escalar a la mitad	Réduire de moitié
+Reemplazar color 1 por color 2 (con la tolerancia de la varita)	Remplacer la couleur 1 par la 2 (avec la tolérance de la baguette)
+Crear una rampa de color 1 a color 2 en la paleta	Créer un dégradé de la couleur 1 à la 2 dans la palette
+Vista previa: {0}	Aperçu : {0}
+Vista previa	Aperçu
+ (herramienta de plugin)	 (outil de plugin)
+ (plugin)	 (plugin)
+Fondo	Fond
+Paneles	Panneaux
+Botones	Boutons
+Botón con el ratón encima	Bouton survolé
+Botón activo	Bouton actif
+Texto del botón activo	Texte du bouton actif
+Bordes	Bordures
+Texto	Texte
+Texto atenuado	Texte atténué
+Fondo del lienzo	Fond du canevas
+Rejilla de bloques	Grille de blocs
+Avisos	Alertes
+Cajas de texto	Zones de texte
+Barra de estado	Barre d'état
+Fotogramas ({0})  -  cada uno con sus capas	Images ({0})  -  chacune avec ses calques
+Nuevo fotograma	Nouvelle image
+Duplicar fotograma	Dupliquer l'image
+Borrar fotograma	Supprimer l'image
+Mover fotograma a la izquierda	Déplacer l'image à gauche
+Mover fotograma a la derecha	Déplacer l'image à droite
+Parar animación (Espacio)	Arrêter l'animation (Espace)
+Animar (Espacio)	Animer (Espace)
+Menos retardo del fotograma	Moins de délai par image
+Más retardo del fotograma	Plus de délai par image
+Nueva etiqueta de animación (rango de fotogramas)	Nouvelle étiquette d'animation (plage d'images)
+Clic: ver solo esta animación y ir a ella  |  clic der.: editar o borrar	Clic : voir seulement cette animation et y aller  |  clic droit : modifier ou supprimer
+Plugins (Lua)	Plugins (Lua)
+Archivos .lua en estas carpetas (se cargan al arrancar o con Recargar):	Fichiers .lua dans ces dossiers (chargés au démarrage ou avec Recharger) :
+Todavía no hay ningún plugin. Copia un archivo .lua a una de esas carpetas y pulsa Recargar.	Aucun plugin pour l'instant. Copiez un fichier .lua dans l'un de ces dossiers et cliquez sur Recharger.
+↻ Recargar	↻ Recharger
+Volver a leer las carpetas de plugins	Relire les dossiers de plugins
+✓ Cerrar	✓ Fermer
+{0} bloques	{0} blocs
+Nueva etiqueta de animación	Nouvelle étiquette d'animation
+Etiqueta de animación	Étiquette d'animation
+Nombre (por ejemplo: andar, saltar)	Nom (par exemple : marche, saut)
+Desde el fotograma	De l'image
+Hasta el fotograma	À l'image
+etiqueta	étiquette
+🗑 Borrar	🗑 Supprimer
+✓ Aceptar	✓ OK
+✗ Cancelar	✗ Annuler
+PNG indexado (paleta)	PNG indexé (palette)
+GIF animado	GIF animé
+Hoja de sprites + JSON	Planche de sprites + JSON
+Exportar	Exporter
+Imagen	Image
+Código	Code
+Indexado (paleta + índices)	Indexé (palette + indices)
+Indexado: solo para código	Indexé : pour le code seulement
+Dibujo indexado: se guarda	Dessin indexé : enregistré
+con su paleta ({0} colores).	avec sa palette ({0} couleurs).
+Colores tal cual (máx. 256)	Couleurs telles quelles (max. 256)
+Reducir a	Réduire à
+Reducir a {0} colores	Réduire à {0} couleurs
+Columnas	Colonnes
+Separación	Espacement
+Hay {0} fotogramas:	Il y a {0} images :
+PNG/JPG: un archivo por	PNG/JPG : un fichier par
+fotograma, "nombre (fotograma x)".	image, "nom (image x)".
+GIF: una sola animación.	GIF : une seule animation.
+✓ Exportar	✓ Exporter
+Texto (string)	Texte (string)
+C (struct)	C (struct)
+C++ (objeto)	C++ (objet)
+Python (objeto)	Python (objet)
+Java (objeto)	Java (objet)
+Kotlin (objeto)	Kotlin (objet)
+JavaScript (objeto)	JavaScript (objet)
+Imagen de referencia	Image de référence
+Una imagen semitransparente bajo el dibujo para calcar. No se guarda en el archivo.	Une image semi-transparente sous le dessin à décalquer. Non enregistrée dans le fichier.
+📂 Cargar imagen...	📂 Charger une image...
+Elegir la imagen	Choisir l'image
+🗑 Quitar	🗑 Retirer
+Quitar la referencia	Retirer la référence
+Mostrar	Afficher
+Opacidad: {0} %	Opacité : {0} %
+{0} x {1} px (se ajusta al lienzo)	{0} x {1} px (ajustée au canevas)
+Todavía no hay ninguna imagen cargada.	Aucune image chargée pour l'instant.
+Elegir color	Choisir une couleur
+Antes	Avant
+Ahora	Après
+Hex	Hex
+Tema de la interfaz	Thème de l'interface
+Plantilla	Modèle
+◐ Oscuro	◐ Sombre
+◐ Claro	◐ Clair
+(personalizado)	(personnalisé)
+Pulsa un cuadro para cambiar ese color:	Cliquez sur une case pour changer cette couleur :
+Propiedades de la capa	Propriétés du calque
+Nombre	Nom
+Modo de mezcla	Mode de fusion
+Importar hoja de sprites	Importer une planche de sprites
+La imagen mide {0} x {1} px. Se corta en celdas iguales.	L'image mesure {0} x {1} px. Elle est découpée en cellules égales.
+Ancho de celda	Largeur de cellule
+Alto de celda	Hauteur de cellule
+Saltar las celdas totalmente vacías	Ignorer les cellules totalement vides
+Saldrán {0} x {1} celdas (cada una un fotograma).	Cela donnera {0} x {1} cellules (chacune une image).
+Ese tamaño de celda no cabe en la imagen.	Cette taille de cellule ne tient pas dans l'image.
+✓ Importar	✓ Importer
+{0} fotogramas importados	{0} images importées
+Nano imagen - nuevo dibujo	Nano imagen - nouveau dessin
+Nuevo dibujo	Nouveau dessin
+Cada bloque mide 16 x 16 píxeles.	Chaque bloc mesure 16 x 16 pixels.
+Plantillas	Modèles
+{0} x {1} bloques	{0} x {1} blocs
+Ancho (bloques)	Largeur (blocs)
+Alto (bloques)	Hauteur (blocs)
+Color de fondo del lienzo	Couleur de fond du canevas
+Transparente (alfa)	Transparent (alpha)
+Color:	Couleur :
+(clic en el cuadro para elegirlo)	(cliquez sur la case pour la choisir)
+✓ Crear	✓ Créer
+Rampa de color	Dégradé de couleurs
+Del color 1 al color 2, empezando en el hueco {0} de la paleta.	De la couleur 1 à la couleur 2, à partir de l'emplacement {0} de la palette.
+Pasos	Étapes
+Mezcla RGB	Mélange RGB
+Por tono	Par teinte
+Solo caben {0} colores desde ese hueco.	Seulement {0} couleurs tiennent depuis cet emplacement.
+✓ Aplicar	✓ Appliquer
+Idioma / Language	Langue / Language
+El cambio se aplica ya; los avisos del sistema y los selectores de archivos cambian al reiniciar.	Le changement s'applique tout de suite ; les alertes système et les sélecteurs de fichiers changent au redémarrage.
+Hay cambios sin guardar. ¿Guardarlos?	Modifications non enregistrées. Les enregistrer ?
+Desindexar	Désindexer
+Editar con su paleta	Modifier avec sa palette
+Esta imagen tiene los colores indexados ({0} colores).\n¿Quieres desindexarlos?\n\nDesindexar: podrás usar cualquier color.\nEditar con su paleta: solo podrás trabajar con esa paleta.	Cette image a des couleurs indexées ({0} couleurs).\nVoulez-vous les désindexer ?\n\nDésindexer : vous pourrez utiliser n'importe quelle couleur.\nModifier avec sa palette : vous ne pourrez utiliser que cette palette.
+¿A cuántos colores quieres indexar el dibujo?	En combien de couleurs indexer le dessin ?
+Indexar	Indexer
+"{0}" ya existe. ¿Sobrescribir?	"{0}" existe déjà. Remplacer ?
+Desindexado: ya puedes usar cualquier color	Désindexé : vous pouvez utiliser n'importe quelle couleur
+Indexado a {0} colores	Indexé en {0} couleurs
+Paleta guardada: {0}	Palette enregistrée : {0}
+No se pudo guardar la paleta	Échec de l'enregistrement de la palette
+Paleta cargada: {0}	Palette chargée : {0}
+No se pudo cargar la paleta	Échec du chargement de la palette
+Referencia: {0}	Référence : {0}
+No se pudo abrir la imagen de referencia	Impossible d'ouvrir l'image de référence
+No se pudo abrir el archivo	Impossible d'ouvrir le fichier
+No se pudo cortar la hoja	Impossible de découper la planche
+No se pudo abrir la imagen	Impossible d'ouvrir l'image
+Esta imagen mide {0} x {1} píxeles.	Cette image mesure {0} x {1} pixels.
+Tiene más de {0} y menos de {1} píxeles de ancho.	Elle fait plus de {0} et moins de {1} pixels de large.
+Tiene más de {0} y menos de {1} píxeles de alto.	Elle fait plus de {0} et moins de {1} pixels de haut.
+No afectará al guardado ni al archivo, pero conviene tenerlo en cuenta.	Cela n'affecte ni l'enregistrement ni le fichier, mais mieux vaut le savoir.
+Guardado: {0}	Enregistré : {0}
+No se pudo guardar	Échec de l'enregistrement
+No se pudo exportar	Échec de l'exportation
+Exportado: {0}	Exporté : {0}
+Exportado: {0} y {1}	Exporté : {0} et {1}
+Exportadas {0} imágenes	{0} images exportées
+Dibujo de Nano imagen (*.nano)	Dessin Nano imagen (*.nano)
+Imágenes y dibujos (*.nano, *.png, *.jpg, *.gif, *.bmp)	Images et dessins (*.nano, *.png, *.jpg, *.gif, *.bmp)
+Paleta de Nano imagen (*.npal)	Palette Nano imagen (*.npal)
+La capa está oculta: actívala para usar "{0}"	Calque masqué : activez-le pour utiliser "{0}"
+el archivo es demasiado grande	le fichier est trop volumineux
+el archivo no declara ningún plugin { ... }	le fichier ne déclare aucun plugin { ... }
+plugin { ... } espera una tabla	plugin { ... } attend une table
+a un plugin le falta name = "..."	il manque name = "..." à un plugin
+{0}: place = "{1}" no existe (usa: {2})	{0} : place = "{1}" n'existe pas (utilisez : {2})
+{0}: type debe ser "tool" o "action"	{0} : type doit être "tool" ou "action"
+{0}: una herramienta necesita press = function(x, y, btn) ... end	{0} : un outil nécessite press = function(x, y, btn) ... end
+{0}: una acción necesita run = function() ... end	{0} : une action nécessite run = function() ... end
+{0} tiene que ser una función	{0} doit être une fonction
+No es un archivo de Nano imagen	Ce n'est pas un fichier Nano imagen
+Archivo de una versión más nueva ({0})	Fichier d'une version plus récente ({0})
+Tamaño no válido	Taille non valide
+Paleta indexada no válida	Palette indexée non valide
+La hoja saldría demasiado grande ({0} x {1})	La planche serait trop grande ({0} x {1})
+No se pudo escribir PNG	Échec de l'écriture du PNG
+No se pudo escribir PNG indexado	Échec de l'écriture du PNG indexé
+El tamaño de celda no cabe en la imagen	La taille de cellule ne tient pas dans l'image
+No es una paleta de Nano imagen	Ce n'est pas une palette Nano imagen
+Color no válido en la paleta: {0}	Couleur non valide dans la palette : {0}
+Formato de imagen no reconocido	Format d'image non reconnu
+La imagen no está indexada	L'image n'est pas indexée
+Hay más de 256 colores distintos: elige cuántos colores quieres	Plus de 256 couleurs distinctes : choisissez le nombre de couleurs
+Hay más de 256 colores distintos: desmarca "Indexado"	Plus de 256 couleurs distinctes : décochez "Indexé"
+Transformar	Transformer
+Pinta recorriendo los colores de la paleta	Peint en parcourant les couleurs de la palette
+Contorno de 1 px con el color 1 alrededor del dibujo	Contour de 1 px avec la couleur 1 autour du dessin
+4 tonos de verde (paleta clásica de consola portátil) en los primeros huecos de la paleta	4 tons de vert (palette classique de console portable) dans les premiers emplacements
+Invierte los colores de la capa o de la selección	Inverse les couleurs du calque ou de la sélection
+Voltea horizontalmente la capa actual de todos los fotogramas	Retourne horizontalement le calque actuel de toutes les images
+Sombra semitransparente abajo a la derecha	Ombre semi-transparente en bas à droite
+Acerca de	À propos
+Editor de imágenes y sprites gratuito	Éditeur d'images et de sprites gratuit
+Con la tecnología de:	Propulsé par :
+Licencias completas en THIRD-PARTY-NOTICES.txt	Licences complètes dans THIRD-PARTY-NOTICES.txt
+Enlazar la celda con la del fotograma anterior (la misma imagen dura más)	Lier la cellule à celle de l'image précédente (la même image dure plus longtemps)
+Extender la celda al fotograma siguiente (lo crea si hace falta)	Étendre la cellule à l'image suivante (la crée si besoin)
+Separar la celda: copia propia de la imagen	Détacher la cellule : sa propre copie de l'image
+Interpolar movimiento entre fotogramas	Interpoler le mouvement entre les images
+Fotograma {0}: {1} ms	Image {0} : {1} ms
+Celda mantenida: es la misma imagen que la del fotograma anterior	Cellule maintenue : même image que l'image précédente
+Clic: elegir esta celda	Clic : choisir cette cellule
+No hay fotograma anterior	Il n'y a pas d'image précédente
+Ya está enlazada con la anterior	Déjà liée à la précédente
+Celda enlazada: comparte imagen con la anterior	Cellule liée : partage son image avec la précédente
+Ya dura el fotograma siguiente	Elle dure déjà sur l'image suivante
+La celda ya es independiente	La cellule est déjà indépendante
+Celda separada: ahora tiene su propia imagen	Cellule détachée : elle a maintenant sa propre image
+La celda de partida está vacía	La cellule de départ est vide
+No cabe: el movimiento se sale del límite de tamaño	Ne tient pas : le mouvement dépasse la limite de taille
+Interpolados {0} fotogramas	{0} images interpolées
+Interpolar movimiento	Interpoler le mouvement
+La imagen de la capa actual se mueve poco a poco hasta el fotograma final.	L'image du calque actuel se déplace peu à peu jusqu'à l'image finale.
+Si ese fotograma ya la tiene en otro sitio, el movimiento sale solo.	Si cette image l'a déjà ailleurs, le mouvement se calcule tout seul.
+Desde el fotograma (el actual)	Depuis l'image (l'actuelle)
+Mover en X (píxeles)	Déplacer en X (pixels)
+Mover en Y (píxeles)	Déplacer en Y (pixels)
+Poner también la imagen movida en el fotograma final	Placer aussi l'image déplacée dans l'image finale
+Pon cuánto se mueve (X o Y distinto de 0)	Indique de combien ça bouge (X ou Y différent de 0)
+Mayús+clic: rango  |  Ctrl+clic: añadir o quitar	Maj+clic : plage  |  Ctrl+clic : ajouter ou retirer
+Unir con la capa de abajo solo en los fotogramas elegidos	Fusionner avec le calque du dessous seulement dans les images choisies
+Aplanar: juntar todas las capas visibles en la capa actual, solo en los fotogramas elegidos	Aplatir : réunir tous les calques visibles dans le calque actuel, seulement dans les images choisies
+Capas unidas en {0} fotograma(s)	Calques fusionnés dans {0} image(s)
+No hay otras capas visibles que juntar	Il n'y a pas d'autres calques visibles à fusionner
+Ojo: la capa de destino tiene opacidad o mezcla y puede verse distinto	Attention : le calque de destination a une opacité ou un mode de fusion et peut paraître différent
+Modo mover: arrastra la selección. Clic sobre ella: escalar y girar	Mode déplacement : glisse la sélection. Clic dessus : redimensionner et tourner
+Cuadritos: escalar (Mayús = proporcional) · Clic derecho: girar · Clic en la selección: salir	Carrés : redimensionner (Maj = proportionnel) · Clic droit : tourner · Clic sur la sélection : sortir
+Desarrollado con la ayuda de Claude (Anthropic)	Développé avec l'aide de Claude (Anthropic)
