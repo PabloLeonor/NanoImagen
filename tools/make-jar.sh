@@ -11,6 +11,7 @@ javac --release 8 -encoding UTF-8 -d build-jar src/nanoimagen/Launcher.java 2>&1
 cp LICENSE NOTICE THIRD-PARTY-NOTICES.txt build-jar/META-INF/
 jar --create --file dist/NanoImagen.jar --main-class nanoimagen.Launcher -C build-jar .
 cp -r plugins dist/plugins
-cp LICENSE NOTICE THIRD-PARTY-NOTICES.txt README.md dist/
+cp LICENSE NOTICE THIRD-PARTY-NOTICES.txt README.md README.en.md CHANGELOG.md dist/
+cp -r docs dist/docs
 rm -rf build-jar
 echo "Listo: dist/NanoImagen.jar"

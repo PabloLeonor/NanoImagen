@@ -42,6 +42,10 @@ public class ResizeTest {
         SwingUtilities.invokeAndWait(() -> f.setSize(600, 400));
         wait(600);
         check("no baja del tamaño mínimo", f.getWidth() >= 1280);
+        // aunque el sistema deje la ventana más pequeña que el mínimo (pasa en Windows), el panel no se aplasta
+        SwingUtilities.invokeAndWait(() -> { f.setMinimumSize(new Dimension(0, 0)); f.setSize(500, 300); });
+        wait(600);
+        check("con la ventana diminuta el panel no se encoge (sigue 1280x800)", panel.getWidth() == 1280 && panel.getHeight() == 800);
         System.out.println(bad == 0 ? "RESIZE OK" : "RESIZE FALLOS " + bad);
         System.exit(bad == 0 ? 0 : 1);
     }

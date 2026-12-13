@@ -5,7 +5,6 @@ import java.awt.Color;
 import java.awt.Component;
 import java.awt.Dimension;
 import java.awt.GraphicsConfiguration;
-import java.awt.GridBagLayout;
 import java.awt.Insets;
 import java.awt.Rectangle;
 import java.awt.Toolkit;
@@ -38,7 +37,15 @@ public final class ScreenFit {
         this.panel = panel;
         this.w = w;
         this.h = h;
-        this.stage = new JPanel(new GridBagLayout());
+        // Escenario propio: centra el panel y, si la ventana es menor, lo ancla arriba a la izquierda y lo recorta
+        // (GridBagLayout lo aplastaba por debajo de su tamaño, rompiendo el dibujo y el ratón).
+        this.stage = new JPanel(null) {
+            @Override public void doLayout() {
+                Dimension d = panel.getPreferredSize();
+                panel.setBounds(Math.max(0, (getWidth() - d.width) / 2), Math.max(0, (getHeight() - d.height) / 2), d.width, d.height);
+            }
+            @Override public Dimension getPreferredSize() { return panel.getPreferredSize(); }
+        };
         stage.setBackground(new Color(0x1B1B20));
     }
 
@@ -83,7 +90,7 @@ public final class ScreenFit {
 
         JFrame f = frame;
         f.getContentPane().remove(panel);
-        panel.setPreferredSize(want);
+        setPanelSize(want);
         stage.add(panel);
         f.getContentPane().add(stage, BorderLayout.CENTER);
         stage.addComponentListener(new ComponentAdapter() {
@@ -100,12 +107,19 @@ public final class ScreenFit {
         f.setMinimumSize(new Dimension(min.width + in2.left + in2.right, min.height + in2.top + in2.bottom));
     }
 
+    /** Fija el tamaño del panel como mínimo, preferido y máximo: si la ventana queda más pequeña, se recorta, no se aplasta. */
+    private void setPanelSize(Dimension d) {
+        panel.setPreferredSize(d);
+        panel.setMinimumSize(d);
+        panel.setMaximumSize(d);
+    }
+
     /** Recalcula la escala para el espacio que hay ahora (llamado al redimensionar la ventana). */
     private void refit() {
         int k = fitScale(stage.getWidth(), stage.getHeight());
         Dimension d = sizeFor(k);
         if (!d.equals(panel.getPreferredSize())) {
-            panel.setPreferredSize(d);
+            setPanelSize(d);
             stage.revalidate();
             stage.repaint();
         }

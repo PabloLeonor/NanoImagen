@@ -19,5 +19,8 @@ copy LICENSE dist\ >nul
 copy NOTICE dist\ >nul
 copy THIRD-PARTY-NOTICES.txt dist\ >nul
 copy README.md dist\ >nul
+copy README.en.md dist\ >nul
+copy CHANGELOG.md dist\ >nul
+xcopy /e /i /q docs dist\docs >nul
 rmdir /s /q build-jar
 echo Listo: dist\NanoImagen.jar
