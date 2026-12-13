@@ -16,6 +16,8 @@ public class ResizeTest {
         wait(2500);
         javax.swing.JFrame f = App.frame;
         var fit = App.fit;
+        fit.setFill(false);   // primero el modo de escala entera
+        wait(300);
         check("la ventana es redimensionable", f.isResizable());
         Rectangle before = f.getBounds();
         Component stage = f.getContentPane().getComponent(0);
@@ -26,6 +28,27 @@ public class ResizeTest {
         wait(600);
         check("al agrandar sin llegar a 2x se mantiene 1280x800", panel.getWidth() == 1280 && panel.getHeight() == 800);
         check("el panel queda centrado en el escenario", Math.abs((stage.getWidth() - panel.getWidth()) / 2 - panel.getX()) <= 1);
+
+        // modo AJUSTAR: la interfaz llena la ventana con la misma proporción
+        SwingUtilities.invokeAndWait(() -> fit.setFill(true));
+        wait(600);
+        int sw = stage.getWidth(), sh = stage.getHeight();
+        check("AJUSTAR: el panel crece por encima de 1280", panel.getWidth() > 1280 && panel.getHeight() > 800);
+        check("AJUSTAR: cabe en la ventana", panel.getWidth() <= sw && panel.getHeight() <= sh);
+        check("AJUSTAR: llena el ancho o el alto", sw - panel.getWidth() <= 2 || sh - panel.getHeight() <= 2);
+        check("AJUSTAR: mantiene la proporción 16:10", Math.abs(panel.getWidth() * 10 - panel.getHeight() * 16) <= 16);
+        // el ratón sigue acertando con la interfaz ampliada: clic en "Crear" del diálogo inicial (framebuffer 734,520)
+        java.awt.Point o = panel.getLocationOnScreen();
+        Robot rb = new Robot();
+        rb.mouseMove(o.x + (int) (734.0 * panel.getWidth() / 1280), o.y + (int) (520.0 * panel.getHeight() / 800));
+        wait(200); rb.mousePress(java.awt.event.InputEvent.BUTTON1_DOWN_MASK); wait(80);
+        rb.mouseRelease(java.awt.event.InputEvent.BUTTON1_DOWN_MASK); wait(600);
+        check("AJUSTAR: el clic con la interfaz ampliada acierta (se cierra el diálogo)", App.ui.modals.isEmpty());
+        BufferedImage fillShot = new Robot().createScreenCapture(new Rectangle(0, 0, 1400, 900));
+        ImageIO.write(fillShot, "png", new java.io.File("/tmp/shots/ajustar.png"));
+        SwingUtilities.invokeAndWait(() -> fit.setFill(false));
+        wait(600);
+        check("ENTERA: vuelve a 1280x800", panel.getWidth() == 1280 && panel.getHeight() == 800);
 
         SwingUtilities.invokeAndWait(fit::toggleFullscreen);
         wait(1200);
@@ -46,6 +69,7 @@ public class ResizeTest {
         SwingUtilities.invokeAndWait(() -> { f.setMinimumSize(new Dimension(0, 0)); f.setSize(500, 300); });
         wait(600);
         check("con la ventana diminuta el panel no se encoge (sigue 1280x800)", panel.getWidth() == 1280 && panel.getHeight() == 800);
+        fit.setFill(true);   // deja el modo por defecto
         System.out.println(bad == 0 ? "RESIZE OK" : "RESIZE FALLOS " + bad);
         System.exit(bad == 0 ? 0 : 1);
     }

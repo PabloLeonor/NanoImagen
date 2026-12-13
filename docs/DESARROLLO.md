@@ -24,7 +24,7 @@ Con Maven: `mvn package` genera `target/nanoimagen-7.10.jar` y `mvn test` pasa l
 
 ## Pantalla y escalado
 
-La interfaz mide 1280x800 y se dibuja en un framebuffer de ese tamaño; `app/ScreenFit` lo muestra a escala entera (1x, 2x...) centrado, y recalcula al redimensionar o con F11. Para forzar la escala al arrancar: `-Dnano.zoom=2`.
+La interfaz mide 1280x800 y se dibuja en un framebuffer de ese tamaño; `app/ScreenFit` lo muestra centrado y recalcula al redimensionar o con F11. Dos modos (F10, se guarda en `~/.nanoimagen/scale.txt`): llenar la ventana con cualquier escala (por defecto) o solo escalas enteras (1x, 2x...). Para forzar la escala al arrancar: `-Dnano.zoom=2`.
 
 ## Estructura del código
 

@@ -4,7 +4,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## 7.10
 - Documentación reorganizada: README corto, `docs/GUIA.md` (uso) y `docs/DESARROLLO.md`; README en inglés; Maven + JUnit; integración continua en GitHub.
-- Ventana **redimensionable** y **pantalla completa con F11**; la interfaz se muestra siempre a escala entera (1x, 2x...) y centrada. Si la ventana queda más pequeña que la interfaz, se recorta en vez de aplastarse.
+- Ventana **redimensionable** y **pantalla completa con F11**; la interfaz crece para llenar la ventana (F10 alterna con escalas solo enteras, siempre nítidas). Si la ventana queda más pequeña que la interfaz, se recorta en vez de aplastarse.
 
 ## 7.9
 - Ajuste a escala entera para el escalado de Windows (125 %, 150 %): sin bordes cortados ni píxeles borrosos.

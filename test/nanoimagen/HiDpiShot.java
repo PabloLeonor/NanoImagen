@@ -17,7 +17,7 @@ public class HiDpiShot {
                 + " escala del sistema: " + f.getGraphicsConfiguration().getDefaultTransform().getScaleX()
                 + " zona útil: " + GraphicsEnvironment.getLocalGraphicsEnvironment().getMaximumWindowBounds());
         if (a.length > 1) {                       // prueba del ratón: clic en "Crear" del diálogo (framebuffer 734,520) con la ventana escalada
-            java.awt.Component panel = f.getContentPane().getComponent(0);
+            java.awt.Component panel = ((java.awt.Container) f.getContentPane().getComponent(0)).getComponent(0);
             java.awt.Point o = panel.getLocationOnScreen();
             Robot rb = new Robot();
             int sx = o.x + (int) (734.0 * panel.getWidth() / 1280), sy = o.y + (int) (520.0 * panel.getHeight() / 800);

@@ -79,6 +79,10 @@ public final class InputHook {
                 fit.toggleFullscreen();
                 return true;
             }
+            if (e.getID() == KeyEvent.KEY_PRESSED && e.getKeyCode() == KeyEvent.VK_F10) {   // llenar la ventana / solo escala entera
+                fit.toggleMode();
+                return true;
+            }
             synchronized (lock) { return ui.key(e); }
         });
 

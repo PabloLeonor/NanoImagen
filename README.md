@@ -35,7 +35,7 @@ Funciona en Windows, Linux y Mac con cualquier Java 11 o superior.
 2. Descarga el `.zip` con el `.jar` de la página de [Releases](https://github.com/PabloLeonor/NanoImagen/releases) y descomprímelo.
 3. Ábrelo con doble clic en `NanoImagen.jar`, o desde una terminal: `java -jar NanoImagen.jar`.
 
-Deja la carpeta `plugins/` junto al `.jar`. La ventana se puede redimensionar y **F11** activa la pantalla completa. Para forzar un tamaño: `java -Dnano.zoom=2 -jar NanoImagen.jar`.
+Deja la carpeta `plugins/` junto al `.jar`. La ventana se puede redimensionar y la interfaz crece para llenarla; **F11** activa la pantalla completa y **F10** alterna entre llenar la ventana y usar solo escalas enteras (1x, 2x…, siempre nítidas). Para forzar un tamaño: `java -Dnano.zoom=2 -jar NanoImagen.jar`.
 
 ## Primeros pasos
 

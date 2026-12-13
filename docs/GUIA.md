@@ -70,7 +70,7 @@ cuadrado o círculo perfecto), selección cuadrada, selección libre, varita má
 | Ctrl+A / Ctrl+D | seleccionar todo / quitar selección | Supr | vaciar selección |
 | Ctrl+N / O / S / E | nuevo, abrir, guardar, exportar | Espacio | reproducir / parar |
 | `+` `-` / rueda | zoom | rueda pulsada, flechas | mover el lienzo |
-| F11 | pantalla completa | | |
+| F11 | pantalla completa | F10 | llenar la ventana / solo escala entera |
 
 ## Colores indexados
 
